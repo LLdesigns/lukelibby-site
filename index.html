@@ -30,6 +30,12 @@
     <title>Luke Libby — Creative Technologist</title>
     <script>
       (function () {
+        // Prefer apex host; keep path/query/hash when www serves content.
+        var host = location.hostname.toLowerCase();
+        if (host === 'www.lukelibby.com') {
+          location.replace('https://lukelibby.com' + location.pathname + location.search + location.hash);
+          return;
+        }
         var stored = localStorage.getItem('theme');
         var theme =
           stored === 'light' || stored === 'dark' ? stored : 'dark';
