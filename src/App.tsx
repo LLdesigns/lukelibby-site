@@ -11,6 +11,7 @@ import { ScrollProgress } from './components/ScrollProgress'
 import { ScrollToHash } from './components/ScrollToHash'
 import { SiteFooter } from './components/SiteFooter'
 import { HoneycombLaunchOverlay } from './components/v2/HoneycombLaunchOverlay'
+import { ScrollToHash } from './components/ScrollToHash'
 import { V2ProjectPage } from './pages/v2/V2ProjectPage'
 import { V3LandingPage } from './pages/v3/V3LandingPage'
 import { V3MyWorkPage } from './pages/v3/V3MyWorkPage'
@@ -147,6 +148,7 @@ function App() {
     <ThemeProvider>
       <AuthProvider>
         <BrowserRouter basename={import.meta.env.BASE_URL}>
+          <ScrollToHash />
           <HoneycombLaunchOverlay />
           <Routes>
             <Route path="/" element={<V3LandingPage />} />

@@ -11,6 +11,8 @@ export type VkMedia = {
   alt?: string
   caption?: string
   aspect?: string
+  /** Constrain tall phone screenshots so they aren't upscaled full-bleed. */
+  size?: 'phone'
 }
 
 export type VkSection = {

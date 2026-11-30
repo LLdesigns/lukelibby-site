@@ -109,6 +109,7 @@ function SectionMedia({ section }: { section: VkSection }) {
             src={section.compare.left.src}
             alt={section.compare.left.alt}
             caption={section.compare.left.caption}
+            size={section.compare.left.size}
           />
         </div>
         <div className="vk-compare__item">
@@ -119,6 +120,7 @@ function SectionMedia({ section }: { section: VkSection }) {
             src={section.compare.right.src}
             alt={section.compare.right.alt}
             caption={section.compare.right.caption}
+            size={section.compare.right.size}
           />
         </div>
       </div>
@@ -138,6 +140,7 @@ function SectionMedia({ section }: { section: VkSection }) {
           src={m.src}
           alt={m.alt}
           caption={m.caption}
+          size={m.size}
         />
       </div>
     )
@@ -154,6 +157,7 @@ function SectionMedia({ section }: { section: VkSection }) {
             src={m.src}
             alt={m.alt}
             caption={m.caption}
+            size={m.size}
           />
         </div>
       ))}

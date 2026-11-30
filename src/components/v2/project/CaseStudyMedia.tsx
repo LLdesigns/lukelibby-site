@@ -9,6 +9,7 @@ type CaseStudyMediaProps = {
   alt?: string
   caption?: string
   className?: string
+  size?: 'phone'
 }
 
 /**
@@ -23,15 +24,15 @@ export function CaseStudyMedia({
   alt,
   caption,
   className,
+  size,
 }: CaseStudyMediaProps) {
   const style = { '--vk-media-aspect': aspect } as CSSProperties
+  const classes = ['vk-media', size === 'phone' ? 'vk-media--phone' : null, className]
+    .filter(Boolean)
+    .join(' ')
 
   return (
-    <figure
-      className={['vk-media', className].filter(Boolean).join(' ')}
-      data-case-media={id}
-      style={style}
-    >
+    <figure className={classes} data-case-media={id} style={style}>
       <div className="vk-media__frame">
         {src ? (
           <img src={withBasePath(src)} alt={alt ?? label} loading="lazy" decoding="async" />
