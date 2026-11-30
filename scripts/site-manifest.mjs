@@ -82,7 +82,7 @@ export const publicPages = [
     path: '/work/ai-lab-production',
     title: 'AI-Assisted Lab Production',
     description:
-      'AI-assisted hands-on lab production workflow that speeds drafting while keeping code checks, instructional judgment, and final approval with a person.',
+      'How I helped compress hands-on lab production from weeks to days through a human-reviewed, multi-agent AI workflow—without handing publication decisions to the model.',
     section: 'Work',
   },
   {

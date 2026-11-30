@@ -22,7 +22,7 @@ Creative technologist and product builder with ten-plus years at Pluralsight and
 - [Video Review](https://lukelibby.com/work/video-review): Internal AI-assisted video review workflow for findings, status, and standards checks in one place. Reviewers reported about 30% less time in review.
 - [Presentation Generation](https://lukelibby.com/work/presentation-generation): Presentation review product: import a deck, check it against standards, and export actionable findings without treating the original file as the only source of truth.
 - [AI Quality Review](https://lukelibby.com/work/ai-quality-review): Technology-course review system for objectives, concepts, procedures, and tools. Content quality review dropped by about 90% via structured spot-checks.
-- [AI-Assisted Lab Production](https://lukelibby.com/work/ai-lab-production): AI-assisted hands-on lab production workflow that speeds drafting while keeping code checks, instructional judgment, and final approval with a person.
+- [AI-Assisted Lab Production](https://lukelibby.com/work/ai-lab-production): How I helped compress hands-on lab production from weeks to days through a human-reviewed, multi-agent AI workflow—without handing publication decisions to the model.
 
 ## Brand & Interface Systems
 - [Terrapin Outdoors](https://lukelibby.com/brand-systems/terrapin-outdoors): Map-first outdoor platform design system with foundations, map shells, and field-ready components (supports OVRmaps).

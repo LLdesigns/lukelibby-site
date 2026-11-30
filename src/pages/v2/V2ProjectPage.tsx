@@ -1,6 +1,7 @@
 import { Link, useParams } from 'react-router-dom'
 import { DocumentHead } from '../../components/DocumentHead'
 import { AiContentQualityCaseStudy } from '../../components/v2/project/AiContentQualityCaseStudy'
+import { LabsCaseStudy } from '../../components/v2/project/LabsCaseStudy'
 import { ProjectPage } from '../../components/v2/project/ProjectPage'
 import { SlideKitCaseStudy } from '../../components/v2/project/SlideKitCaseStudy'
 import { VideoKitCaseStudy } from '../../components/v2/project/VideoKitCaseStudy'
@@ -20,7 +21,6 @@ const editorialStudies = {
   'presentation-generation': plottrCaseStudy,
   ovrmaps: ovrmapsCaseStudy,
   wyldtracks: wyldtracksCaseStudy,
-  'ai-lab-production': labsCaseStudy,
   'play-it-pro': playitproCaseStudy,
 } as const
 
@@ -76,6 +76,20 @@ export function V2ProjectPage() {
           type="article"
         />
         <AiContentQualityCaseStudy />
+      </>
+    )
+  }
+
+  if (slug === 'ai-lab-production') {
+    return (
+      <>
+        <DocumentHead
+          title={labsCaseStudy.title}
+          description={labsCaseStudy.description}
+          pathname={`/work/${labsCaseStudy.slug}`}
+          type="article"
+        />
+        <LabsCaseStudy />
       </>
     )
   }

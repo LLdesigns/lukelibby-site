@@ -4,7 +4,7 @@ export const labsProject: ProjectDocument = {
   slug: 'ai-lab-production',
   title: 'AI-Assisted Lab Production',
   description:
-    'An AI-assisted hands-on lab production workflow that speeds drafting while keeping code checks, instructional judgment, and final approval with a person.',
+    'How I helped compress hands-on lab production from weeks to days through a human-reviewed, multi-agent AI workflow—without handing publication decisions to the model.',
   published: true,
   theme: {
     background: '#f5f4f2',
@@ -14,16 +14,16 @@ export const labsProject: ProjectDocument = {
     accent: '#e66e42',
   },
   hero: {
-    eyebrow: 'Labs',
+    eyebrow: 'Pluralsight / AI-Assisted Production',
     title: 'AI-Assisted Lab Production',
-    lede: 'Faster drafts, with the same gates a lab had to pass before.',
-    role: 'I led the discovery and built the production workflow. The question was whether AI could sit inside lab production and still leave instructional design, code accuracy, and publishing standards intact.',
-    meta: 'Production workflow · Published · Anonymized',
+    lede: 'From weeks of production to days.',
+    role: 'As product designer on a cross-functional initiative, I designed a context-driven multi-agent workflow connecting instructional research, content development, technical validation, and human review.',
+    meta: 'AI Orchestration · Workflow Design · Technical Learning',
     tags: [
-      'Learning Design',
+      'Product Discovery',
       'Workflow Design',
-      'AI-Assisted Production',
-      'Project Lead',
+      'AI Orchestration',
+      'Human-in-the-Loop',
     ],
   },
   blocks: [

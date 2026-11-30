@@ -1,163 +1,240 @@
-import type { VkEditorialCaseStudy } from './vkCaseStudyTypes'
+/** AI-Assisted Lab Production case study. Conceptual visuals only — no internal tooling. */
 
-export const labsCaseStudy: VkEditorialCaseStudy = {
+export const labsCaseStudy = {
   slug: 'ai-lab-production',
   title: 'AI-Assisted Lab Production',
   crumb: 'Lab Production',
   description:
-    'An AI-assisted hands-on lab production workflow that speeds drafting while keeping code checks, instructional judgment, and final approval with a person.',
+    'How I helped compress hands-on lab production from weeks to days through a human-reviewed, multi-agent AI workflow—without handing publication decisions to the model.',
   next: { label: 'Play It Pro', href: '/work/play-it-pro' },
   hero: {
-    eyebrow: 'Labs',
+    eyebrow: 'Pluralsight / AI-Assisted Production',
     title: 'AI-Assisted Lab Production',
-    lede: 'Faster drafts, with the same gates a lab had to pass before.',
-    intro:
-      'I led the discovery and built the production workflow. The question was whether AI could sit inside lab production and still leave instructional design, code accuracy, and publishing standards intact.',
+    lede: 'From weeks of production to days.',
+    paragraphs: [
+      'I began experimenting with whether AI could help produce meaningful, technically accurate hands-on learning experiences in a fraction of the existing production time.',
+      'After publishing an early Python learning path that received strong learner ratings, I was selected for a cross-functional team exploring a larger challenge: could we reduce a four-to-six-week production process to just three days?',
+      "As the team's product designer, I developed a multi-agent workflow connecting instructional research, content development, technical validation, and human review.",
+      "We didn't reach three days. We achieved approximately five, then continued refining the workflow through reviewer feedback.",
+    ],
     meta: [
-      { label: 'Status', value: 'Production workflow · Published · Anonymized' },
+      {
+        label: 'Role',
+        value: 'Technical Content Producer / Product Designer, Cross-Functional Initiative',
+      },
+      { label: 'Company', value: 'Pluralsight' },
       {
         label: 'Focus',
-        value: 'Learning Design, Workflow Design, AI-Assisted Production, Project Lead',
+        value: 'AI Orchestration, Workflow Design, Technical Learning',
+      },
+      {
+        label: 'Responsibilities',
+        value:
+          'Discovery, Product Design, Agent Orchestration, Prototyping, Technical Validation, Testing, Iteration',
       },
     ],
   },
-  sections: [
-    {
-      id: 'process',
-      nav: 'Process',
-      label: '01 / Process',
-      title: 'Start with the hard question.',
-      paragraphs: [
-        'Faster text generation was not the goal. I needed a workflow that still held up to instructional design, code checks, and publishing standards.',
-      ],
-      items: [
-        {
-          title: 'Map the production system',
-          body: 'I mapped brief to draft, technical review, instructional review, validation, and publication: where work was repetitive, where judgment mattered, and where a mistake would ship.',
-        },
-        {
-          title: 'Measure against production frameworks',
-          body: 'Lab content was checked against backward-design objectives, competency rubrics, and scaffolded practice, the same standards that helped produce publish-ready labs.',
-        },
-        {
-          title: 'Draw the AI boundary',
-          body: 'Drafting, outlining, and early structuring could be assisted. Code validation, instructional judgment, framework checks, and final sign-off stayed human.',
-        },
-        {
-          title: 'Run the workflow end to end',
-          body: 'Structured inputs, assisted drafts, human verification, validation, and handoffs, tracked for speed and quality against the existing path.',
-        },
-        {
-          title: 'Measure speed and repeatability',
-          body: 'The workflow moved faster without skipping review, and it held up across topics and formats, not only on a single pass.',
-        },
-      ],
-    },
-    {
-      id: 'before-after',
-      nav: 'Before / after',
-      label: '02 / Before and After',
-      title: 'What changed in the path.',
-      paragraphs: [
-        'Before, authoring was mostly manual. Instructional drift, code risk, and slow review loops all fed the same production bottleneck.',
-        'After, the path ran learning brief → assisted draft → instructional review → code validation → production-ready lab, with human checkpoints still in the loop.',
-      ],
-      compare: {
-        left: {
-          id: 'labs-before',
-          label: 'Before',
-          src: '/images/case-studies/hands-on-ai-flow/manual_production_strain.png',
-          alt: 'Diagram of manual lab production strain leading to a production bottleneck',
-          caption: 'Authoring, drift, code risk, and slow review feeding the same bottleneck.',
-          aspect: '16 / 10',
-        },
-        right: {
-          id: 'labs-after',
-          label: 'After',
-          src: '/images/case-studies/hands-on-ai-flow/structured_lab_pipeline.png',
-          alt: 'Diagram of a structured AI-assisted lab pipeline from brief to production-ready lab',
-          caption: 'Brief → assisted draft → instructional review → code validation → ready lab.',
-          aspect: '16 / 10',
-        },
+  challenge: {
+    id: 'challenge',
+    nav: 'Challenge',
+    label: '01 / The Challenge',
+    title: 'Could we produce a meaningful lab in three days?',
+    paragraphs: [
+      'Traditional hands-on lab production involved several dependent stages: technical environment setup, instructional writing, exercise development, validation tests, quality assurance, and publication.',
+      'Completing that process typically required four to six weeks.',
+      'The challenge was to explore whether AI could compress the production cycle without compromising the instructional or technical quality of the finished experience.',
+      "The goal wasn't simply to generate content faster. A successful lab still needed to teach a meaningful skill, function inside its technical environment, and accurately validate learner progress.",
+    ],
+    comparison: [
+      {
+        label: 'Before',
+        value: '4–6 weeks',
+        detail: 'Traditional production cycle',
+        tone: 'before' as const,
       },
-    },
-    {
-      id: 'workflow',
-      nav: 'Workflow',
-      label: '03 / Production Workflow',
-      title: 'End to end, not “write faster.”',
-      paragraphs: [
-        'The easy version of the project was “use AI to write labs faster.” The version I tested was end to end: define the objective, assist the scaffold, assemble the draft, then human review, validation, and publish. The diagram is sanitized. It does not show prompts, internal tools, or lab content.',
-      ],
-      media: [
-        {
-          id: 'labs-workflow',
-          label: 'Workflow',
-          src: '/images/case-studies/hands-on-ai-flow/aidiaflow.png',
-          alt: 'Sanitized workflow diagram for AI-assisted hands-on lab production from objectives through human review to publication',
-          caption: 'Sanitized overview of the production workflow.',
-          aspect: '16 / 10',
-        },
-      ],
-    },
-    {
-      id: 'gates',
-      nav: 'Gates',
-      label: '04 / Human Review Gates',
-      title: 'Where judgment stays human.',
-      paragraphs: [
-        'The checkpoints spell out what still has to be true: objective alignment, step clarity, code accuracy, and production standards. That boundary map was the product decision—AI can draft and structure, but a person still owns whether the lab is accurate and whether it teaches.',
-      ],
-      compare: {
-        left: {
-          id: 'labs-checkpoints',
-          label: 'Checkpoints',
-          src: '/images/case-studies/hands-on-ai-flow/review_checkpoint_map.png',
-          alt: 'Review checkpoint map for objective alignment, step clarity, code accuracy, and production standards',
-          caption: 'The same kinds of gates a publish-ready lab already had to pass.',
-          aspect: '16 / 10',
-        },
-        right: {
-          id: 'labs-boundary',
-          label: 'Boundary',
-          src: '/images/case-studies/hands-on-ai-flow/ai_boundary_map.png',
-          alt: 'Map of where AI drafts a hands-on lab and where a person still owns code checks, instructional judgment, and approval',
-          caption: 'Assist the draft and the structure. Leave code, judgment, and sign-off with a person.',
-          aspect: '16 / 10',
-        },
+      {
+        label: 'Target',
+        value: '3 days',
+        detail: 'Experimental production goal',
+        tone: 'target' as const,
       },
-    },
-    {
-      id: 'constraints',
-      nav: 'Constraints',
-      label: '05 / System Constraints',
-      title: 'What had to stay true.',
-      paragraphs: [
-        'Hands-on labs need an objective, a progression, accurate steps, and an environment that will not strand the learner. Production already measured work against backward design, competency, and scaffolded practice. Those checks were why the pipeline existed—not an extra review taped on at the end.',
-        'I mapped the path from brief to draft, technical review, instructional review, validation, and publication, and marked where a repeated task could move and where a mistake would ship. The workflow ran across topics and formats, not as a one-off exercise.',
-        'I directed the workflow and where the boundary sat. AI assisted the drafting inside that boundary. It did not validate the code, make the instructional call, or sign the lab off. This story stays anonymized: no prompts, internal tooling, or confidential lab content.',
-      ],
-    },
-    {
-      id: 'outcome',
-      nav: 'Results',
-      label: '06 / Results',
-      title: 'The draft got faster. The decision to publish did not get delegated.',
-      paragraphs: [
-        'The workflow moved through staging into published production use and continued gathering feedback. Time to publication dropped by about 60 percent on average, and by as much as 90 percent in some cases, with a person still verifying the lab. That is what this production run showed, not a claim about every later lab. I am not publishing a count of labs here.',
-      ],
-      metrics: [
-        {
-          value: '~60%',
-          label: 'Average reduction in time to publication (this production run)',
-        },
-        {
-          value: 'Up to ~90%',
-          label: 'Reduction in some cases, with human verification still required',
-        },
-      ],
-      takeaway:
-        'What I kept is the boundary: assist the draft and the structure, and leave code, instructional judgment, and final approval with a person.',
-    },
-  ],
+      {
+        label: 'Achieved',
+        value: '~5 days',
+        detail: 'AI-assisted production turnaround',
+        tone: 'achieved' as const,
+      },
+    ],
+  },
+  experiment: {
+    id: 'experiment',
+    nav: 'Experimentation',
+    label: '02 / Early Experimentation',
+    title: 'A Python learning path showed what might be possible.',
+    paragraphs: [
+      'I began experimenting with AI-assisted technical content development before the broader cross-functional initiative.',
+      'One early result was a beginner Python learning path designed to introduce foundational programming concepts through hands-on exercises.',
+      'The learning path was published and received strong learner ratings, providing an encouraging signal that AI-assisted development could contribute to meaningful educational experiences.',
+      'That early exploration helped establish the opportunity for further investigation.',
+    ],
+    tests: [
+      {
+        title: 'Could AI assist instructional development?',
+        body: 'Generate coherent learning experiences from defined objectives.',
+      },
+      {
+        title: 'Could the content function technically?',
+        body: 'Produce exercises, code, and validation logic that worked in the lab environment.',
+      },
+      {
+        title: 'Could quality be maintained?',
+        body: 'Create experiences that remained useful after technical and human review.',
+      },
+    ],
+  },
+  workflow: {
+    id: 'workflow',
+    nav: 'Workflow',
+    label: '03 / Defining the Workflow',
+    title: 'Start with the learning objective, not the generated content.',
+    paragraphs: [
+      'Before building a lab, I researched the subject and examined what learners needed to understand before attempting the exercise.',
+      'I identified prerequisite knowledge, explored the appropriate depth of instruction, and established what successful completion should demonstrate.',
+      "I used instructional frameworks, including Bloom's Taxonomy and Webb's Depth of Knowledge, to reason about the depth, sequence, and type of learning activity.",
+      'These requirements helped establish the constraints that guided AI-assisted development.',
+    ],
+    considerations: [
+      {
+        title: 'Prerequisites',
+        body: 'What knowledge or skills does the learner need first?',
+      },
+      {
+        title: 'Instructional depth',
+        body: 'How deeply should the subject be taught?',
+      },
+      {
+        title: 'Learning activity',
+        body: 'What should the learner actually do to develop or demonstrate understanding?',
+      },
+      {
+        title: 'Success criteria',
+        body: 'What evidence would demonstrate that the intended objective had been achieved?',
+      },
+    ],
+    highlight:
+      'The learning objective established the requirements. AI helped develop the experience within them.',
+  },
+  orchestration: {
+    id: 'orchestration',
+    nav: 'Orchestration',
+    label: '04 / Multi-Agent Orchestration',
+    title: 'Designing agents that build on one another.',
+    paragraphs: [
+      'My initial orchestration experiments focused on understanding what each agent produced and what information subsequent agents actually needed.',
+      'I structured the process into specialized stages, each responsible for a portion of lab development.',
+      'Rather than repeatedly passing the entire project into every interaction, each stage received relevant context and constraints established by previous work.',
+      'This helped preserve instructional intent while keeping individual tasks focused and their outputs easier to inspect.',
+    ],
+    stages: [
+      {
+        title: '01 / Research & Requirements',
+        body: 'Subject research, prerequisites, instructional depth, and learning objectives.',
+      },
+      {
+        title: '02 / Instructional Structure',
+        body: 'Lab scenario, sequence, activities, and expected learning outcomes.',
+      },
+      {
+        title: '03 / Content & Technical Development',
+        body: 'Instructions, supporting materials, executable code, and environment requirements.',
+      },
+      {
+        title: '04 / Validation Development',
+        body: 'Expected solutions, assessment logic, and validation requirements.',
+      },
+      {
+        title: '05 / Technical Verification',
+        body: 'Execute the lab, inspect failures, and determine whether it meets the established requirements.',
+      },
+      {
+        title: '06 / Human Review',
+        body: 'SME and reviewer assessment before publication.',
+      },
+    ],
+    rationale: [
+      'Separating responsibilities made it easier to inspect individual outputs, identify where problems originated, and improve specific parts of the workflow.',
+      "The purpose of orchestration wasn't simply to automate more steps. It was to maintain continuity and quality as work passed between specialized tasks.",
+    ],
+  },
+  testing: {
+    id: 'testing',
+    nav: 'Testing',
+    label: '05 / Testing & Iteration',
+    title: 'Review improved the labs and the system producing them.',
+    paragraphs: [
+      'Each lab underwent human review before publication.',
+      'We evaluated instructional quality, technical accuracy, environment behavior, and validation logic.',
+      'Interviews with users and reviewers informed changes to the learning experiences and the production workflow.',
+      'When a reviewer identified an issue, we corrected the affected lab. We also updated the relevant agent instructions, validation prompts, or system constraints to reduce the likelihood of the same problem recurring.',
+      'This created two connected improvement processes: refining individual labs and refining the workflow responsible for producing them.',
+    ],
+    loops: [
+      {
+        title: 'Lab improvement',
+        steps: ['Review finding', 'Correct issue', 'Retest lab'],
+      },
+      {
+        title: 'System improvement',
+        steps: [
+          'Review finding',
+          'Identify failure pattern',
+          'Update agent or validation',
+          'Improve subsequent outputs',
+        ],
+      },
+    ],
+    why: 'The objective was not merely to publish individual labs. It was to develop a repeatable production approach that could improve as new problems were discovered.',
+    evidence: [
+      'User interviews',
+      'Reviewer feedback',
+      'Technical testing',
+      'Human quality review',
+      'Revisions and republication',
+    ],
+  },
+  outcome: {
+    id: 'outcome',
+    nav: 'Outcome',
+    label: '06 / The Outcome',
+    title: 'Five days instead of four to six weeks.',
+    paragraphs: [
+      'The initiative set an ambitious target of producing a meaningful hands-on lab within three days.',
+      'We did not meet that target. We achieved an approximately five-day production turnaround while retaining technical validation and human review.',
+      'The work continued beyond the initial experiment. I created and generated more than 60 hands-on technical learning experiences across Python, SQL, R, and Jupyter Notebook.',
+      'The project demonstrated how AI-assisted orchestration could compress technical content production while preserving the review process needed to maintain quality.',
+    ],
+    metrics: [
+      { value: '~5 days', label: 'Achieved production turnaround' },
+      { value: '4–6 weeks', label: 'Previous production cycle' },
+      { value: '60+', label: 'Hands-on learning experiences produced' },
+    ],
+    comparison: '4–6 weeks → ~5 days',
+    quality:
+      'Quality remained a core success criterion throughout the initiative, supported by technical testing, human review, learner feedback, and iterative corrections.',
+  },
+  reflection: {
+    id: 'reflection',
+    nav: 'Reflection',
+    label: '07 / Reflection',
+    title: 'Improving the workflow meant improving the feedback loop.',
+    paragraphs: [
+      'This project reinforced that AI-assisted production works best when the process surrounding the model is deliberately designed.',
+      'The most important decisions involved establishing instructional requirements, separating specialized responsibilities, controlling how context moved between stages, and validating the outputs.',
+      'Human feedback was particularly valuable because it revealed weaknesses in both the individual learning experience and the orchestration itself.',
+      'Looking back, I would formalize more of the evaluation process earlier, measuring recurring failure types, rework, validation reliability, and production time across a larger sample.',
+      'That would provide a stronger understanding of which improvements delivered the greatest value.',
+    ],
+    takeaway:
+      "The breakthrough wasn't generating a lab with AI. It was designing a process that could repeatedly turn AI-assisted work into publishable learning experiences.",
+  },
 }

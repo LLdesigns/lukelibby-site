@@ -1,0 +1,170 @@
+/* AI-Assisted Lab Production — extends shared .vk case-study shell. */
+
+.lab .vk-bar__crumb {
+  max-width: min(42vw, 280px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.lab-sticky {
+  position: sticky;
+  top: 88px;
+  align-self: start;
+  z-index: 1;
+}
+
+.lab-sec-media {
+  margin-top: clamp(28px, 4vw, 48px);
+}
+
+.lab-sec-follow {
+  margin-top: clamp(28px, 4vw, 40px);
+}
+
+.lab-hero-copy .vk-body + .vk-body {
+  margin-top: 14px;
+}
+
+.lab-compare {
+  margin: 36px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(16px, 3vw, 28px);
+}
+
+.lab-compare li {
+  padding: 4px 0 0;
+  border-top: 2px solid color-mix(in srgb, var(--v3-ink) 18%, transparent);
+}
+
+.lab-compare li[data-tone='before'] {
+  border-top-color: color-mix(in srgb, var(--v3-ink) 35%, transparent);
+}
+
+.lab-compare li[data-tone='target'] {
+  border-top-color: var(--v3-orange);
+}
+
+.lab-compare li[data-tone='achieved'] {
+  border-top-color: var(--v3-cyan);
+}
+
+.lab-compare__label {
+  margin: 14px 0 8px;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--vk-soft);
+}
+
+.lab-compare__value {
+  margin: 0;
+  font-size: clamp(28px, 4vw, 44px);
+  font-weight: 700;
+  letter-spacing: -0.04em;
+  line-height: 1.05;
+  color: var(--v3-ink);
+}
+
+.lab-compare__detail {
+  margin: 10px 0 0;
+  max-width: 18ch;
+  font-size: 15px;
+  line-height: 1.4;
+  color: var(--vk-muted);
+}
+
+.lab-outcome-compare {
+  margin: 20px 0 0;
+  font-size: clamp(22px, 2.8vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  color: var(--v3-ink);
+}
+
+.lab .vk-metrics {
+  margin-top: clamp(36px, 5vw, 56px);
+  padding-top: 0;
+}
+
+.lab .vk-metrics strong {
+  line-height: 1.05;
+}
+
+.lab .vk-metrics p {
+  margin-top: 14px;
+}
+
+.lab-finding {
+  margin: 28px 0 0;
+  padding: 24px 0 0;
+  border-top: 1px solid color-mix(in srgb, var(--v3-line) 70%, transparent);
+  max-width: 48ch;
+}
+
+.lab-finding p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--vk-muted);
+}
+
+.lab-evidence {
+  margin: 28px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+  max-width: 40ch;
+}
+
+.lab-evidence li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--vk-muted);
+}
+
+.lab-evidence li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: var(--v3-green);
+}
+
+.lab .vk-wire__stroke-green {
+  stroke: var(--v3-green);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.lab-wire__context {
+  opacity: 0.55;
+}
+
+@media (max-width: 900px) {
+  .lab-sticky {
+    position: static;
+  }
+
+  .lab-compare {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .lab .vk-bar__crumb {
+    display: none;
+  }
+}
