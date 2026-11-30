@@ -18,10 +18,10 @@ Creative technologist and product builder with ten-plus years at Pluralsight and
 - [OVRmaps](https://lukelibby.com/work/ovrmaps): Founded outdoor maps product (formerly referenced as GearTraxx): maps, GPS recording, trail observations, and community sharing. Published mobile + web.
 - [WyldTracks](https://lukelibby.com/work/wyldtracks): Independent wildlife field journal: photo-first capture, evidence-backed IDs, GBIF validation, and a personal observation record. Live at wyldtracks.com.
 - [Play It Pro](https://lukelibby.com/work/play-it-pro): Independent music education platform for teachers, students, and tutorial authors: structured lessons, learning paths, and a curated tutorial library.
-- [SlideKit](https://lukelibby.com/work/slidekit): PowerPoint standards add-in. Slide review time down ~28% and slide creation time down ~34% by catching presentation problems before video production.
-- [VideoKit](https://lukelibby.com/work/videokit): Internal AI-assisted video review workflow for findings, status, and standards checks in one place. Reviewers reported about 30% less time in review.
-- [Plottr](https://lukelibby.com/work/plottr): Presentation review product: import a deck, check it against standards, and export actionable findings without treating the original file as the only source of truth.
-- [Luma](https://lukelibby.com/work/luma): Technology-course review system for objectives, concepts, procedures, and tools. Content quality review dropped by about 90% via structured spot-checks.
+- [Presentation Toolset](https://lukelibby.com/work/presentation-toolset): PowerPoint standards add-in. Slide review time down ~28% and slide creation time down ~34% by catching presentation problems before video production.
+- [Video Review](https://lukelibby.com/work/video-review): Internal AI-assisted video review workflow for findings, status, and standards checks in one place. Reviewers reported about 30% less time in review.
+- [Presentation Generation](https://lukelibby.com/work/presentation-generation): Presentation review product: import a deck, check it against standards, and export actionable findings without treating the original file as the only source of truth.
+- [AI Quality Review](https://lukelibby.com/work/ai-quality-review): Technology-course review system for objectives, concepts, procedures, and tools. Content quality review dropped by about 90% via structured spot-checks.
 - [AI-Assisted Lab Production](https://lukelibby.com/work/ai-lab-production): AI-assisted hands-on lab production workflow that speeds drafting while keeping code checks, instructional judgment, and final approval with a person.
 
 ## Brand & Interface Systems

@@ -40,8 +40,8 @@ export const productStoriesList: ProductStoryDetail[] = PRODUCT_STORY_ORDER.map(
 
 const STORY_TO_V2_HREF: Record<string, string> = {
   'ai-lab-production': '/work/ai-lab-production',
-  'presentation-builder': '/work/plottr',
-  plottr: '/work/plottr',
+  'presentation-builder': '/work/presentation-generation',
+  plottr: '/work/presentation-generation',
   'play-it-pro': '/work/play-it-pro',
   skatespot: '/',
   wyldtracks: '/work/wyldtracks',

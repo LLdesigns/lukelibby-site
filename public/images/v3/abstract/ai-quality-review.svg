@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-hidden="true">
+  <rect width="800" height="800" fill="#f5f4f2"/>
+  <!-- cyan plane behind graph -->
+  <rect x="480" y="80" width="240" height="360" fill="#08c5d8"/>
+  <!-- green title mark -->
+  <rect x="70" y="90" width="180" height="40" fill="#20d369"/>
+  <!-- objective block -->
+  <rect x="70" y="160" width="200" height="120" fill="#101010"/>
+  <rect x="90" y="190" width="120" height="12" fill="#f5f4f2" opacity="0.55"/>
+  <rect x="90" y="216" width="90" height="12" fill="#f5f4f2" opacity="0.35"/>
+  <!-- relationship paths -->
+  <g fill="none" stroke="#101010" stroke-width="3">
+    <path d="M270 220 H340"/>
+    <path d="M420 180 L500 260"/>
+    <path d="M420 260 L500 260"/>
+    <path d="M420 340 L500 260"/>
+    <path d="M500 260 H580"/>
+    <path d="M420 340 V430 H280"/>
+  </g>
+  <!-- concept nodes -->
+  <circle cx="380" cy="180" r="40" fill="#ffffff" stroke="#101010" stroke-width="3"/>
+  <circle cx="380" cy="260" r="48" fill="#e66e42"/>
+  <circle cx="380" cy="340" r="40" fill="#08c5d8"/>
+  <circle cx="620" cy="260" r="44" fill="#101010"/>
+  <circle cx="280" cy="430" r="36" fill="#20d369"/>
+  <!-- evidence strip -->
+  <rect x="70" y="500" width="660" height="90" fill="#ffffff" stroke="#101010" stroke-width="3"/>
+  <rect x="100" y="530" width="160" height="30" fill="#08c5d8"/>
+  <rect x="280" y="530" width="160" height="30" fill="#101010" opacity="0.12"/>
+  <rect x="460" y="530" width="120" height="30" fill="#e66e42"/>
+  <rect x="600" y="530" width="100" height="30" fill="#20d369"/>
+  <!-- review chips -->
+  <rect x="70" y="620" width="140" height="50" fill="#101010"/>
+  <rect x="230" y="620" width="140" height="50" fill="#ffffff" stroke="#101010" stroke-width="3"/>
+  <rect x="390" y="620" width="140" height="50" fill="#e66e42"/>
+  <!-- cropped orange semicircle -->
+  <circle cx="800" cy="720" r="120" fill="#e66e42"/>
+</svg>

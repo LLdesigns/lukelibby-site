@@ -7,11 +7,11 @@ export const playItProProject: ProjectDocument = {
     'A music education platform for teachers, students, and tutorial authors: structured lessons, learning paths, and a curated tutorial library.',
   published: true,
   theme: {
-    background: '#14110e',
-    surface: '#221c17',
-    ink: '#f6f1ea',
-    muted: '#cbbdae',
-    accent: '#e0a15c',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#e66e42',
   },
   hero: {
     eyebrow: 'Independent product',

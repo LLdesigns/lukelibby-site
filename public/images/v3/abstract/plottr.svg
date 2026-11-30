@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-hidden="true">
+  <rect width="800" height="800" fill="#f5f4f2"/>
+  <!-- green structural bar -->
+  <rect x="70" y="90" width="36" height="520" fill="#20d369"/>
+  <!-- diagram frame -->
+  <rect x="130" y="120" width="540" height="420" fill="#ffffff"/>
+  <rect x="130" y="120" width="540" height="420" fill="none" stroke="#101010" stroke-width="3"/>
+  <!-- cyan offset accent -->
+  <rect x="620" y="180" width="110" height="280" fill="#08c5d8"/>
+  <!-- connecting paths -->
+  <g fill="none" stroke="#101010" stroke-width="3" stroke-linecap="square">
+    <path d="M250 230 H400 V340 H550"/>
+    <path d="M400 340 V440"/>
+    <path d="M250 440 H400"/>
+  </g>
+  <!-- nodes -->
+  <rect x="200" y="190" width="100" height="80" fill="#101010"/>
+  <rect x="350" y="300" width="100" height="80" fill="#08c5d8"/>
+  <rect x="500" y="190" width="100" height="80" fill="#e66e42"/>
+  <circle cx="250" cy="440" r="42" fill="#20d369"/>
+  <circle cx="400" cy="440" r="42" fill="#101010"/>
+  <!-- template chips -->
+  <rect x="160" y="580" width="150" height="48" fill="#101010"/>
+  <rect x="330" y="580" width="150" height="48" fill="#e66e42"/>
+  <rect x="500" y="580" width="150" height="48" fill="#ffffff" stroke="#101010" stroke-width="3"/>
+  <!-- cropped orange semicircle -->
+  <circle cx="70" cy="700" r="110" fill="#e66e42"/>
+  <rect x="0" y="700" width="180" height="110" fill="#f5f4f2"/>
+</svg>

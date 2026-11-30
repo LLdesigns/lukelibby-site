@@ -1,25 +1,25 @@
 import type { ProjectDocument } from './types'
 
 export const videokitProject: ProjectDocument = {
-  slug: 'videokit',
-  title: 'VideoKit',
+  slug: 'video-review',
+  title: 'Video Review',
   description:
     'An internal AI-assisted video review workflow I started so notes, standards checks, and fix status could live with the clip instead of across separate tools.',
   published: true,
   theme: {
-    background: '#121416',
-    surface: '#1c2124',
-    ink: '#f2f4f3',
-    muted: '#b7c0c4',
-    accent: '#d27a62',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#e66e42',
   },
   hero: {
     eyebrow: 'Internal product',
-    title: 'VideoKit',
+    title: 'Video Review',
     lede: 'AI-Assisted Video Review',
     highlight:
       'Reviewers reported about 30% less time in review. Key decisions: three scan presets instead of dense toggles, and human accept/reject kept on every finding.',
-    role: 'Video reviews had been spread across multiple tools for years. I initiated VideoKit and led the product direction, UX/UI design, and implementation approach. Enterprise security and architecture set the boundaries.',
+    role: 'Video reviews had been spread across multiple tools for years. I initiated Video Review and led the product direction, UX/UI design, and implementation approach. Enterprise security and architecture set the boundaries.',
     meta: 'Internal product · Published',
     tags: [
       'Product Strategy',
@@ -38,7 +38,7 @@ export const videokitProject: ProjectDocument = {
       title: 'The Problem',
       paragraphs: [
         'Authors still uploaded and published the same way they already did. The gap was in the middle of the workflow. A file moved through separate tools for storage, comments, and tracking, and a spreadsheet could mark a video as in review without saying what was still wrong.',
-        'The teams already understood the problem. I started VideoKit myself; it was not an assigned project. Standups, interviews, reviews, and reported bugs helped me identify additional requirements. Timestamped comments were my first idea, but they were not enough. Reviewers needed to track review status, change a finding when it was wrong, and keep earlier scan results available. That was separate from authors still needing to revise the video once feedback came back.',
+        'The teams already understood the problem. I started Video Review myself; it was not an assigned project. Standups, interviews, reviews, and reported bugs helped me identify additional requirements. Timestamped comments were my first idea, but they were not enough. Reviewers needed to track review status, change a finding when it was wrong, and keep earlier scan results available. That was separate from authors still needing to revise the video once feedback came back.',
         'The audience was the internal teams who review training video, and the external authors those teams work with. The first release group was smaller than that full audience. I do not have a count of who was active in it.',
       ],
     },
@@ -49,7 +49,7 @@ export const videokitProject: ProjectDocument = {
       eyebrow: 'Affinity mapping',
       title: 'User Research',
       paragraphs: [
-        'The same research rooms that shaped SlideKit also informed VideoKit. Authors mapped audio gear, Camtasia, screen capture, and “slide / video frustration.” Those notes were not a product brief. They were working evidence that recording problems and review problems sat in the same production path.',
+        'The same research rooms that shaped Presentation Toolset also informed Video Review. Authors mapped audio gear, Camtasia, screen capture, and “slide / video frustration.” Those notes were not a product brief. They were working evidence that recording problems and review problems sat in the same production path.',
         'That pattern shaped the product direction: put the finding on the timeline, keep status with the clip, and stop asking people to rewatch a whole file just to find something that was already known.',
       ],
       frames: [
@@ -76,7 +76,7 @@ export const videokitProject: ProjectDocument = {
       eyebrow: 'Author Orientation',
       title: 'Early Review Process',
       intro:
-        'Author Orientation Version 2 already put a production sample—Module 1, Clip 1—through PE review and a walkthrough call before an author spent weeks on the rest of the course. That loop is the production context VideoKit was built for: get the finding onto the clip early, iterate until the team is confident enough to continue, then keep going.',
+        'Author Orientation Version 2 already put a production sample—Module 1, Clip 1—through PE review and a walkthrough call before an author spent weeks on the rest of the course. That loop is the production context Video Review was built for: get the finding onto the clip early, iterate until the team is confident enough to continue, then keep going.',
       image: '/images/v2/author-research/author-orientation-videokit.jpg',
       imageAlt:
         'Glass whiteboard flowchart titled Author Orientation Version 2 with nine numbered steps from intro email through first-clip review to full course production',
@@ -108,7 +108,7 @@ export const videokitProject: ProjectDocument = {
       ],
       media: {
         src: '/images/v2/videokit/review-layout.png',
-        alt: 'VideoKit review layout with clips and transcript on the left, player and waveform in the center, and module findings on the right',
+        alt: 'Video Review review layout with clips and transcript on the left, player and waveform in the center, and module findings on the right',
       },
       caption: 'The review layout: clips and transcript, the picture, and the finding.',
     },
@@ -125,14 +125,14 @@ export const videokitProject: ProjectDocument = {
       frames: [
         {
           src: '/images/v2/videokit/analyzer-settings-early.png',
-          alt: 'Earlier VideoKit analyzer settings with many toggleable check families',
+          alt: 'Earlier Video Review analyzer settings with many toggleable check families',
           label: 'Earlier',
           note: 'Many toggles. Templates helped, but choosing what to run was still hard.',
           fit: 'contain',
         },
         {
           src: '/images/v2/videokit/analyzer-settings-later.png',
-          alt: 'Later VideoKit AI settings with Default, Face to Camera, and Audio Only presets',
+          alt: 'Later Video Review AI settings with Default, Face to Camera, and Audio Only presets',
           label: 'Later',
           note: 'Three presets. Reviewers choose a scan preset instead of configuring every individual check.',
           fit: 'contain',
@@ -159,7 +159,7 @@ export const videokitProject: ProjectDocument = {
       title: 'Results',
       statement: 'Reviewers reported approximately 30% less time spent reviewing videos.',
       detail:
-        'VideoKit moved through staging into a published release for internal reviewers and external authors, then continued gathering feedback. Reviewers reported about 30 percent less time in review. Separately, they described a self-serve scan returning in seconds where the old loop had taken days. Those are different reports, not one study, and reviewers still had to look—the check did not replace that. If I started again, I would connect the work to the wider production outcome sooner. The success criteria continued to evolve throughout development.',
+        'Video Review moved through staging into a published release for internal reviewers and external authors, then continued gathering feedback. Reviewers reported about 30 percent less time in review. Separately, they described a self-serve scan returning in seconds where the old loop had taken days. Those are different reports, not one study, and reviewers still had to look—the check did not replace that. If I started again, I would connect the work to the wider production outcome sooner. The success criteria continued to evolve throughout development.',
     }
   ],
 }

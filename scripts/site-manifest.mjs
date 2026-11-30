@@ -51,29 +51,29 @@ export const publicPages = [
     section: 'Work',
   },
   {
-    path: '/work/slidekit',
-    title: 'SlideKit',
+    path: '/work/presentation-toolset',
+    title: 'Presentation Toolset',
     description:
       'PowerPoint standards add-in. Slide review time down ~28% and slide creation time down ~34% by catching presentation problems before video production.',
     section: 'Work',
   },
   {
-    path: '/work/videokit',
-    title: 'VideoKit',
+    path: '/work/video-review',
+    title: 'Video Review',
     description:
       'Internal AI-assisted video review workflow for findings, status, and standards checks in one place. Reviewers reported about 30% less time in review.',
     section: 'Work',
   },
   {
-    path: '/work/plottr',
-    title: 'Plottr',
+    path: '/work/presentation-generation',
+    title: 'Presentation Generation',
     description:
       'Presentation review product: import a deck, check it against standards, and export actionable findings without treating the original file as the only source of truth.',
     section: 'Work',
   },
   {
-    path: '/work/luma',
-    title: 'Luma',
+    path: '/work/ai-quality-review',
+    title: 'AI Quality Review',
     description:
       'Technology-course review system for objectives, concepts, procedures, and tools. Content quality review dropped by about 90% via structured spot-checks.',
     section: 'Work',
@@ -120,9 +120,9 @@ export const spaShellRoutes = [
   '/work/ovrmaps',
   '/work/wyldtracks',
   '/work/play-it-pro',
-  '/work/slidekit',
-  '/work/videokit',
-  '/work/plottr',
-  '/work/luma',
+  '/work/presentation-toolset',
+  '/work/video-review',
+  '/work/presentation-generation',
+  '/work/ai-quality-review',
   '/work/ai-lab-production',
 ]

@@ -1,21 +1,21 @@
 import type { ProjectDocument } from './types'
 
 export const slidekitProject: ProjectDocument = {
-  slug: 'slidekit',
-  title: 'SlideKit',
+  slug: 'presentation-toolset',
+  title: 'Presentation Toolset',
   description:
     'A PowerPoint add-in I started so course authors could fix standards problems while they were still editing, before those problems were recorded into a video.',
   published: true,
   theme: {
-    background: '#14110e',
-    surface: '#221c17',
-    ink: '#f6f1ea',
-    muted: '#cbbdae',
-    accent: '#e0a15c',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#e66e42',
   },
   hero: {
     eyebrow: 'Internal product',
-    title: 'SlideKit',
+    title: 'Presentation Toolset',
     lede: 'PowerPoint Standards Add-in',
     highlight:
       'Slide review time decreased by 28%, and slide creation time decreased by 34%—reviewers spent less time hunting for edits, and authors spent less time hunting for critical presentation assets across multiple places.',
@@ -90,7 +90,7 @@ export const slidekitProject: ProjectDocument = {
       title: 'Production Themes and Orientation',
       paragraphs: [
         'Closer columns tracked where the production sample and scripts created delay or confusion. Separately, the orientation path was rewritten on a whiteboard so a first clip could be reviewed before an author spent weeks on a full course.',
-        'SlideKit did not replace that whole path. It removed one expensive class of failure inside it: standards problems that only showed up after recording.',
+        'Presentation Toolset did not replace that whole path. It removed one expensive class of failure inside it: standards problems that only showed up after recording.',
       ],
       frames: [
         {
@@ -117,7 +117,7 @@ export const slidekitProject: ProjectDocument = {
       title: 'Slide and Video Tooling',
       paragraphs: [
         'Under Hardware / Software, authors described PowerPoint templates, asset hunting, Author Kit confusion, and places where slide work spilled into recording. That working evidence supported keeping standards fixes in the deck instead of another handbook.',
-        'The audio and Camtasia columns on this wall later informed VideoKit. The slides and assets columns stayed with SlideKit.',
+        'The audio and Camtasia columns on this wall later informed Video Review. The slides and assets columns stayed with Presentation Toolset.',
       ],
       frames: [
         {
@@ -183,7 +183,7 @@ export const slidekitProject: ProjectDocument = {
         'On the Tools tab, an author selects a shape and applies formatting that used to require a separate search. Title case with tech-term awareness, and casing fixes for product names, run against the selection or the slide. Authors still write the words; the add-in removes the extra step outside PowerPoint.',
       image: '/images/v2/slidekit/tools-title-case.gif',
       imageAlt:
-        'SlideKit Tools tab applying title case and terminology fixes beside a PowerPoint slide',
+        'Presentation Toolset Tools tab applying title case and terminology fixes beside a PowerPoint slide',
       caption: 'Tools: select a shape, fix title case and terminology without leaving the deck.',
     },
     {
@@ -199,14 +199,14 @@ export const slidekitProject: ProjectDocument = {
       frames: [
         {
           src: '/images/v2/slidekit/assets-library.gif',
-          alt: 'SlideKit Assets tab browsing the approved icon library beside a PowerPoint slide',
+          alt: 'Presentation Toolset Assets tab browsing the approved icon library beside a PowerPoint slide',
           label: 'Browse',
           note: 'The approved set lives next to the canvas.',
           fit: 'contain',
         },
         {
           src: '/images/v2/slidekit/assets-search.gif',
-          alt: 'SlideKit Assets tab with a search for SQL icons and color filter applied',
+          alt: 'Presentation Toolset Assets tab with a search for SQL icons and color filter applied',
           label: 'Search',
           note: 'Name, category, and color narrow the set without leaving the deck.',
           fit: 'contain',
@@ -223,7 +223,7 @@ export const slidekitProject: ProjectDocument = {
         'Review lists what is still wrong, ignored, or fixed. Each finding points at a slide, explains what to change, and opens the control that can repair that failure. Notes can still move into the existing review process, so the add-in did not ask the organization to abandon that step.',
       image: '/images/v2/slidekit/review-findings.gif',
       imageAlt:
-        'SlideKit Review tab listing active findings with fix and remove actions beside a PowerPoint slide',
+        'Presentation Toolset Review tab listing active findings with fix and remove actions beside a PowerPoint slide',
       caption: 'Review: active findings beside the slide, with a path to fix or set aside.',
     },
     {
@@ -235,7 +235,7 @@ export const slidekitProject: ProjectDocument = {
       paragraphs: [
         'Assets, formatting, review, and short documentation sit together in the add-in. The asset library comes first, so an author can search, replace, or drop an image without leaving the deck. Approved fonts and colors are the ones on offer; the author still decides what the slide says.',
         'A general formatting control and a review fix are different jobs. The review card names the failure, explains why it matters, and opens the control that can fix it. The note can still be copied into the existing review process, so the organization did not have to abandon that step.',
-        'Long decks made a slow check useless. The approach used a temporary JSON reading of the presentation, scanned in the background, so the author could keep editing. PowerPoint did not always tag a title as a title, network access was limited, and some integrations were unavailable, so the check inferred from the deck instead of calling an outside service. That reading later became the starting point for Plottr. I set the product, the behavior, and the interface. AI assisted the implementation.',
+        'Long decks made a slow check useless. The approach used a temporary JSON reading of the presentation, scanned in the background, so the author could keep editing. PowerPoint did not always tag a title as a title, network access was limited, and some integrations were unavailable, so the check inferred from the deck instead of calling an outside service. That reading later became the starting point for Presentation Generation. I set the product, the behavior, and the interface. AI assisted the implementation.',
       ],
     },
     {

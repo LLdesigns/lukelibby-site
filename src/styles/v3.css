@@ -1,11 +1,7 @@
+@import './v3-tokens.css';
+@import './v3-shapes.css';
+
 .v3 {
-  --v3-paper: #f5f4f2;
-  --v3-ink: #101010;
-  --v3-orange: #e66e42;
-  --v3-green: #20d369;
-  --v3-cyan: #08c5d8;
-  --v3-line: #aaa;
-  --v3-font: 'Space Grotesk', Arial, Helvetica, sans-serif;
   /* Isolate from the site dark theme so the landing stays paper/ink. */
   --color-bg: var(--v3-paper);
   --color-text-on-dark: var(--v3-ink);
@@ -223,22 +219,12 @@
 }
 
 .v3-section-label {
-  display: flex;
-  align-items: center;
-  gap: 25px;
+  display: block;
   margin: 0 0 36px;
-}
-
-.v3-section-label::after {
-  content: '';
-  height: 1px;
-  background: var(--v3-line);
-  flex: 1;
 }
 
 .v3-section {
   padding: 100px 0;
-  /* Section label keeps its own right-hand rule; no full-width top stroke. */
   border-top: none;
 }
 
@@ -288,7 +274,7 @@
 
 .v3-case {
   display: grid;
-  grid-template-columns: minmax(0, 0.95fr) minmax(160px, 0.85fr) minmax(0, 1.35fr) minmax(0, 0.55fr);
+  grid-template-columns: minmax(0, 0.95fr) minmax(160px, 0.85fr) minmax(0, 1.55fr);
   gap: 32px;
   padding: 48px 0;
   border-top: 1px solid var(--v3-line);
@@ -296,6 +282,10 @@
   text-decoration: none;
   color: inherit;
   transition: background-color 180ms ease, transform 220ms ease;
+}
+
+.v3-lead + .v3-case {
+  border-top: 0;
 }
 
 .v3-case > * {
@@ -338,8 +328,15 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
   transition: transform 320ms ease;
+}
+
+.v3-case[href*='videokit'] .v3-case__thumb,
+.v3-case[href*='slidekit'] .v3-case__thumb,
+.v3-case[href$='/luma'] .v3-case__thumb,
+.v3-case[href*='ovrmaps'] .v3-case__thumb {
+  background: #f5f4f2;
 }
 
 .v3-case__copy {
@@ -353,6 +350,7 @@
 }
 
 .v3-case__result {
+  margin-top: 28px;
   border-left: 5px solid var(--accent);
   padding-left: 20px;
 }
@@ -367,6 +365,7 @@
 .v3-case__result p {
   font-size: 16px;
   margin-top: 8px;
+  max-width: none;
 }
 
 .v3-selected__more {
@@ -407,9 +406,12 @@
   align-items: start;
 }
 
+.v3-about__photo-wrap {
+  max-width: 320px;
+}
+
 .v3-about__photo {
   margin: 0;
-  max-width: 320px;
   overflow: hidden;
   border-radius: 3px;
 }
@@ -568,6 +570,7 @@
   text-decoration: none;
   color: #fff;
   overflow: hidden;
+  border-radius: 3px;
   transition: transform 220ms ease;
 }
 
@@ -601,8 +604,21 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center top;
+  object-position: center;
   transition: transform 320ms ease;
+}
+
+/* Abstract geometric tiles — keep shapes readable under the label gradient */
+.v3-work-tile[href*='videokit'] img,
+.v3-work-tile[href*='slidekit'] img,
+.v3-work-tile[href*='plottr'] img,
+.v3-work-tile[href$='/luma'] img,
+.v3-work-tile[href*='ovrmaps'] img,
+.v3-work-tile[href*='wyldtracks'] img,
+.v3-work-tile[href*='ai-lab-production'] img,
+.v3-work-tile[href*='play-it-pro'] img {
+  object-fit: contain;
+  background: #f5f4f2;
 }
 
 .v3-work-tile__meta {
@@ -632,13 +648,23 @@
   text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
 }
 
+.v3-work-tile__form {
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  line-height: 1.35;
+  color: rgba(255, 255, 255, 0.78);
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.55);
+}
+
 @media (max-width: 900px) {
   .v3-about__layout {
     grid-template-columns: 1fr;
     gap: 28px;
   }
 
-  .v3-about__photo {
+  .v3-about__photo-wrap {
     max-width: 280px;
   }
 
@@ -699,7 +725,7 @@
   }
 }
 
-/* Tablet: title full-width, then thumb + copy, then metric */
+/* Tablet: title full-width, then thumb + copy (metric stays under copy) */
 @media (max-width: 1100px) {
   .v3-case {
     grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
@@ -717,10 +743,6 @@
 
   .v3-case__copy {
     grid-column: 2;
-  }
-
-  .v3-case__result {
-    grid-column: 1 / -1;
   }
 
   .v3-process {
@@ -746,8 +768,7 @@
 
   .v3-case__meta,
   .v3-case__thumb,
-  .v3-case__copy,
-  .v3-case__result {
+  .v3-case__copy {
     grid-column: 1;
   }
 

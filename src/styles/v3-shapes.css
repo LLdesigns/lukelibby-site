@@ -1,0 +1,173 @@
+/* Subtle geometric accents — orange arc, cyan disc, green bar. */
+
+.v3-shape-field {
+  position: relative;
+  isolation: isolate;
+}
+
+.v3-shape {
+  position: absolute;
+  pointer-events: none;
+  z-index: 0;
+  opacity: 0.16;
+}
+
+.v3-shape--orange-arc {
+  width: clamp(140px, 28%, 280px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--v3-orange);
+  /* Half-circle peek: crop with host overflow or offset off-edge */
+}
+
+.v3-shape--cyan-dot {
+  width: clamp(28px, 4vw, 48px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: var(--v3-cyan);
+  opacity: 0.2;
+}
+
+.v3-shape--green-bar {
+  height: 10px;
+  width: clamp(72px, 14%, 160px);
+  border-radius: 8px;
+  background: var(--v3-green);
+  opacity: 0.18;
+}
+
+/* Hero / photo: arc sits behind media, cyan offsets opposite corner */
+.v3-shape-field--hero .v3-shape--orange-arc {
+  left: -18%;
+  bottom: -12%;
+  width: clamp(160px, 55%, 320px);
+  opacity: 0.2;
+}
+
+.v3-shape-field--hero .v3-shape--cyan-dot {
+  right: -6%;
+  top: 12%;
+  width: clamp(36px, 8%, 64px);
+  opacity: 0.22;
+}
+
+.v3-shape-field--hero .v3-shape--green-bar {
+  display: none;
+}
+
+/* Rail / title: quieter arc behind heading */
+.v3-shape-field--rail {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.v3-shape-field--rail .v3-shape--orange-arc {
+  left: -0.55em;
+  top: 50%;
+  width: 1.45em;
+  height: 1.45em;
+  transform: translateY(-50%);
+  opacity: 0.18;
+}
+
+.v3-shape-field--rail .v3-shape--cyan-dot {
+  right: -0.85em;
+  top: 0.15em;
+  width: 0.42em;
+  height: 0.42em;
+  opacity: 0.22;
+}
+
+.v3-shape-field--rail .v3-shape--green-bar {
+  display: none;
+}
+
+.v3-shape-field--rail > :not(.v3-shape) {
+  position: relative;
+  z-index: 1;
+}
+
+/* Footer: thin green bar + tiny arc */
+.v3-shape-field--footer {
+  overflow: visible;
+}
+
+.v3-shape-field--footer .v3-shape--orange-arc {
+  left: -1.5rem;
+  bottom: -0.6rem;
+  width: 3.2rem;
+  height: 3.2rem;
+  opacity: 0.14;
+}
+
+.v3-shape-field--footer .v3-shape--green-bar {
+  left: 2.4rem;
+  bottom: 0.35rem;
+  opacity: 0.2;
+}
+
+.v3-shape-field--footer .v3-shape--cyan-dot {
+  display: none;
+}
+
+.v3-shape-field--footer > :not(.v3-shape) {
+  position: relative;
+  z-index: 1;
+}
+
+/* Case-study / about media hosts */
+.vp-hero__visual-host.v3-shape-field,
+.v3-about__photo-wrap.v3-shape-field {
+  overflow: visible;
+}
+
+.vp-hero__visual-host .vp-hero__visual,
+.v3-about__photo-wrap .v3-about__photo {
+  position: relative;
+  z-index: 1;
+}
+
+.vp-hero__copy.v3-shape-field--hero {
+  overflow: visible;
+}
+
+.vp-hero__copy.v3-shape-field--hero .v3-shape--orange-arc {
+  left: -1.5rem;
+  bottom: -1rem;
+  width: clamp(120px, 30%, 200px);
+  z-index: 0;
+}
+
+.vp-hero__copy.v3-shape-field--hero .v3-shape--cyan-dot {
+  right: 8%;
+  top: 0;
+}
+
+.vp-hero__copy.v3-shape-field--hero > :not(.v3-shape) {
+  position: relative;
+  z-index: 1;
+}
+
+.vp-end.v3-shape-field--footer {
+  position: relative;
+}
+
+@media (max-width: 800px) {
+  .v3-shape-field--hero .v3-shape--orange-arc {
+    left: -12%;
+    bottom: -8%;
+    width: clamp(120px, 48%, 220px);
+  }
+
+  .v3-shape-field--hero .v3-shape--cyan-dot {
+    right: -4%;
+    width: clamp(28px, 10%, 44px);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .v3-shape {
+    transition: none;
+  }
+}

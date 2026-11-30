@@ -110,7 +110,7 @@ export const consultingProof = {
     {
       label: 'Presentation Builder',
       detail: 'Production workflow product turning messy decks into structured, usable data',
-      href: '/work/plottr',
+      href: '/work/presentation-generation',
     },
     {
       label: 'Play It Pro',

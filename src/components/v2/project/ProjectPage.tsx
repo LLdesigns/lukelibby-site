@@ -1,10 +1,12 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import type { CSSProperties } from 'react'
 import type { ProjectBlock, ProjectDocument } from '../../../data/v2/projects/types'
 import { withBasePath } from '../../../utils/basePath'
+import { ensureV3Font } from '../../../utils/v3Font'
 import { ScrollToTopButton } from '../../ScrollToTopButton'
 import { SubtleMotion } from '../../SubtleMotion'
+import { V3AccentShapes } from '../../v3/V3AccentShapes'
 import { EditorialProjectHero } from './EditorialProjectHero'
 import { ProductMediaShowcase } from './ProductMediaShowcase'
 import { ProjectDecisionFeature } from './ProjectDecisionFeature'
@@ -19,13 +21,7 @@ import { PlateBlock } from './PlateBlock'
 
 
 type ThemeStyle = CSSProperties & {
-  '--p-bg': string
-  '--p-surface': string
-  '--p-ink': string
-  '--p-muted': string
   '--p-accent': string
-  '--p-font': string
-  '--p-font-display': string
 }
 
 function Kicker({ children }: { children: string }) {
@@ -441,20 +437,18 @@ function BlockView({ block }: { block: ProjectBlock }) {
 export function ProjectPage({ project }: { project: ProjectDocument }) {
   const [menuOpen, setMenuOpen] = useState(false)
   const style: ThemeStyle = {
-    '--p-bg': project.theme.background,
-    '--p-surface': project.theme.surface,
-    '--p-ink': project.theme.ink,
-    '--p-muted': project.theme.muted,
     '--p-accent': project.theme.accent,
-    '--p-font': project.theme.font ?? 'var(--font-sans)',
-    '--p-font-display': project.theme.fontDisplay ?? 'var(--font-display)',
   }
 
+  useEffect(() => {
+    ensureV3Font()
+  }, [])
+
   return (
-    <article className="vp" style={style} data-motion>
+    <article className="vp" style={style} data-motion data-theme="light">
       <header className="vp-bar">
-        <Link to="/" className="vp-bar__back">
-          <span aria-hidden="true">←</span> All work
+        <Link to="/work" className="vp-bar__back">
+          <span aria-hidden="true">‹</span> All work
         </Link>
         <p className="vp-bar__name">Luke Libby</p>
         <button
@@ -487,10 +481,10 @@ export function ProjectPage({ project }: { project: ProjectDocument }) {
         ))}
       </div>
 
-      <footer className="vp-end">
+      <V3AccentShapes as="footer" variant="footer" className="vp-end">
         {project.closing ? <p>{project.closing}</p> : null}
-        <Link to="/">Back to all work</Link>
-      </footer>
+        <Link to="/work">Back to all work</Link>
+      </V3AccentShapes>
       <SubtleMotion root=".vp" />
       <ScrollToTopButton />
     </article>

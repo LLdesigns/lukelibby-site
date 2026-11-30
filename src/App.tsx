@@ -27,18 +27,39 @@ import { NotesLayer } from './components/notes/NotesLayer'
 /** Set to true to show the sticky notes overlay */
 const NOTES_FEATURE_ENABLED = false
 
-/** Old story / case-study / v2 URLs → current project pages at /work/:slug. */
+/** Old story / case-study / v2 / renamed work URLs → current project pages. */
 const LEGACY_TO_WORK: Record<string, string> = {
   wyldtracks: '/work/wyldtracks',
   nutriant: '/work/wyldtracks',
   'play-it-pro': '/work/play-it-pro',
-  'presentation-builder': '/work/plottr',
-  plottr: '/work/plottr',
+  'presentation-builder': '/work/presentation-generation',
+  plottr: '/work/presentation-generation',
   'ai-lab-production': '/work/ai-lab-production',
-  slidekit: '/work/slidekit',
-  videokit: '/work/videokit',
-  luma: '/work/luma',
+  slidekit: '/work/presentation-toolset',
+  videokit: '/work/video-review',
+  luma: '/work/ai-quality-review',
   ovrmaps: '/work/ovrmaps',
+  'video-review': '/work/video-review',
+  'presentation-toolset': '/work/presentation-toolset',
+  'presentation-generation': '/work/presentation-generation',
+  'ai-quality-review': '/work/ai-quality-review',
+}
+
+/** Renamed work slugs that should 301-style redirect to the public URL. */
+const WORK_SLUG_REDIRECTS: Record<string, string> = {
+  videokit: '/work/video-review',
+  slidekit: '/work/presentation-toolset',
+  plottr: '/work/presentation-generation',
+  luma: '/work/ai-quality-review',
+  'presentation-builder': '/work/presentation-generation',
+}
+
+function WorkProjectOrRedirect() {
+  const { slug } = useParams<{ slug: string }>()
+  if (slug && WORK_SLUG_REDIRECTS[slug]) {
+    return <Navigate to={WORK_SLUG_REDIRECTS[slug]} replace />
+  }
+  return <V2ProjectPage />
 }
 
 function LegacyStoryRedirect() {
@@ -130,7 +151,7 @@ function App() {
           <Routes>
             <Route path="/" element={<V3LandingPage />} />
             <Route path="/work" element={<V3MyWorkPage />} />
-            <Route path="/work/:slug" element={<V2ProjectPage />} />
+            <Route path="/work/:slug" element={<WorkProjectOrRedirect />} />
             <Route path="/v2" element={<Navigate to="/" replace />} />
             <Route path="/v3" element={<Navigate to="/" replace />} />
             <Route path="/v2/work/:slug" element={<LegacyV2WorkRedirect />} />

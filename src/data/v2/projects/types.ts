@@ -4,9 +4,9 @@ export type ProjectTheme = {
   ink: string
   muted: string
   accent: string
-  /** Body / UI font stack. Defaults to site sans (Poppins). */
+  /** Body / UI font stack. Defaults to v3 Space Grotesk. */
   font?: string
-  /** Heading font stack. Defaults to site display (Poppins). */
+  /** Heading font stack. Defaults to v3 Space Grotesk. */
   fontDisplay?: string
 }
 

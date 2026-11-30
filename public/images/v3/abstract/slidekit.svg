@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" role="img" aria-hidden="true">
+  <rect width="800" height="800" fill="#f5f4f2"/>
+  <!-- cyan offset behind canvas -->
+  <rect x="380" y="100" width="300" height="420" fill="#08c5d8"/>
+  <!-- presentation canvas -->
+  <rect x="80" y="140" width="460" height="340" fill="#ffffff"/>
+  <rect x="80" y="140" width="460" height="340" fill="none" stroke="#101010" stroke-width="3"/>
+  <!-- green title mark -->
+  <rect x="110" y="180" width="160" height="28" fill="#20d369"/>
+  <!-- layout blocks -->
+  <rect x="110" y="240" width="220" height="14" fill="#101010" opacity="0.2"/>
+  <rect x="110" y="268" width="180" height="14" fill="#101010" opacity="0.15"/>
+  <rect x="110" y="310" width="130" height="100" fill="#08c5d8"/>
+  <rect x="260" y="310" width="130" height="100" fill="#e66e42"/>
+  <rect x="410" y="310" width="90" height="100" fill="#101010" opacity="0.12"/>
+  <!-- tools column -->
+  <rect x="560" y="160" width="170" height="400" fill="#101010"/>
+  <rect x="580" y="190" width="70" height="12" fill="#e66e42"/>
+  <rect x="580" y="230" width="130" height="44" fill="#f5f4f2"/>
+  <rect x="580" y="290" width="130" height="44" fill="#f5f4f2"/>
+  <rect x="580" y="350" width="130" height="44" fill="#20d369"/>
+  <rect x="580" y="410" width="130" height="44" fill="#08c5d8"/>
+  <rect x="580" y="480" width="90" height="12" fill="#f5f4f2" opacity="0.5"/>
+  <!-- orange cropped semicircle -->
+  <circle cx="800" cy="560" r="130" fill="#e66e42"/>
+  <rect x="560" y="620" width="160" height="20" fill="#101010"/>
+  <rect x="80" y="560" width="200" height="20" fill="#101010" opacity="0.18"/>
+  <rect x="80" y="600" width="140" height="20" fill="#101010" opacity="0.12"/>
+</svg>

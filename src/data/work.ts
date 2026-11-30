@@ -154,7 +154,7 @@ export const productStories: WorkItem[] = [
 
     imageAlt: 'Sanitized presentation-to-programmatic slide workflow diagram',
 
-    href: '/work/plottr',
+    href: '/work/presentation-generation',
 
     ctaLabel: 'Read Story',
 

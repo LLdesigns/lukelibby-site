@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import { V3AccentShapes } from '../../components/v3/V3AccentShapes'
 import { V3Shell } from '../../components/v3/V3Shell'
 import { v3AllWork } from '../../data/v3/landing'
 import { withBasePath } from '../../utils/basePath'
@@ -16,7 +17,9 @@ export function V3MyWorkPage() {
           <Link className="v3-work-bar__back" to="/">
             <span aria-hidden="true">‹</span> Back
           </Link>
-          <h1 className="v3-work-bar__title">My Work</h1>
+          <V3AccentShapes variant="rail">
+            <h1 className="v3-work-bar__title">My Work</h1>
+          </V3AccentShapes>
         </header>
 
         <section aria-label="All work">
@@ -26,7 +29,7 @@ export function V3MyWorkPage() {
                 key={item.id}
                 className="v3-work-tile"
                 to={item.href}
-                aria-label={`${item.title} — ${item.type}`}
+                aria-label={`${item.title} — ${item.form}`}
                 data-reveal
               >
                 <img
@@ -38,6 +41,7 @@ export function V3MyWorkPage() {
                 <span className="v3-work-tile__meta">
                   <span className="v3-work-tile__type">{item.type}</span>
                   <span className="v3-work-tile__title">{item.title}</span>
+                  <span className="v3-work-tile__form">{item.form}</span>
                 </span>
               </Link>
             ))}

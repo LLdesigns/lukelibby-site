@@ -1,9 +1,9 @@
 import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
+import { V3AccentShapes } from '../../components/v3/V3AccentShapes'
 import { V3Shell } from '../../components/v3/V3Shell'
 import {
   v3About,
-  v3Approach,
   v3Brand,
   v3Capabilities,
   v3Contact,
@@ -264,10 +264,10 @@ export function V3LandingPage() {
               <div className="v3-case__copy">
                 <h3>{item.headline}</h3>
                 <p>{item.body}</p>
-              </div>
-              <div className="v3-case__result">
-                <strong>{item.result}</strong>
-                <p>{item.resultLabel}</p>
+                <div className="v3-case__result">
+                  <strong>{item.result}</strong>
+                  <p>{item.resultLabel}</p>
+                </div>
               </div>
             </Link>
           ))}
@@ -278,36 +278,23 @@ export function V3LandingPage() {
           </div>
         </section>
 
-        <section className="v3-section" id="approach" aria-labelledby="approach-heading">
-          <h2 className="v3-section-label" id="approach-heading">
-            {v3Approach.label}
-          </h2>
-          <div className="v3-process">
-            {v3Approach.steps.map((step) => (
-              <div key={step.index} className="v3-process__step" data-reveal>
-                <small>{step.index}</small>
-                <h3>{step.title}</h3>
-                <p>{step.body}</p>
-              </div>
-            ))}
-          </div>
-        </section>
-
         <section className="v3-section v3-about" id="about" aria-labelledby="about-heading">
           <h2 className="v3-section-label" id="about-heading">
             {v3About.label}
           </h2>
           <div className="v3-about__layout">
-            <figure className="v3-about__photo" data-reveal>
-              <img
-                src={withBasePath(v3About.photoSrc)}
-                alt={v3About.photoAlt}
-                width={720}
-                height={900}
-                loading="lazy"
-                decoding="async"
-              />
-            </figure>
+            <V3AccentShapes variant="hero" className="v3-about__photo-wrap" data-reveal>
+              <figure className="v3-about__photo">
+                <img
+                  src={withBasePath(v3About.photoSrc)}
+                  alt={v3About.photoAlt}
+                  width={720}
+                  height={900}
+                  loading="lazy"
+                  decoding="async"
+                />
+              </figure>
+            </V3AccentShapes>
             <div className="v3-about__copy">
               <p className="v3-lead" data-reveal>
                 {v3About.lead}

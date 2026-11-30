@@ -111,9 +111,9 @@ export const experience = [
       'Built internal products and AI-assisted systems for learning and video production—designing the product, the relationships in the content, and the workflows teams use to ship.',
     contributions: [
       {
-        label: 'VideoKit & SlideKit',
+        label: 'Video Review & Presentation Toolset',
         detail:
-          'Designed and developed internal products for video review, presentation standards, and production workflows. SlideKit decreased slide review time by 28% and slide creation time by 34%.',
+          'Designed and developed internal products for video review, presentation standards, and production workflows. Presentation Toolset decreased slide review time by 28% and slide creation time by 34%.',
       },
       {
         label: 'AI workflows & MCPs',

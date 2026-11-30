@@ -1,0 +1,10 @@
+/* Shared v3 palette — used by landing (.v3) and case studies (.vp). */
+:root {
+  --v3-paper: #f5f4f2;
+  --v3-ink: #101010;
+  --v3-orange: #e66e42;
+  --v3-green: #20d369;
+  --v3-cyan: #08c5d8;
+  --v3-line: #aaa;
+  --v3-font: 'Space Grotesk', Arial, Helvetica, sans-serif;
+}

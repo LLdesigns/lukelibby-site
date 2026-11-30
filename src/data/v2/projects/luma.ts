@@ -1,17 +1,17 @@
 import type { ProjectDocument } from './types'
 
 export const lumaProject: ProjectDocument = {
-  slug: 'luma',
-  title: 'Luma',
+  slug: 'ai-quality-review',
+  title: 'AI Quality Review',
   description:
     'A technology-course review system: map objectives, concepts, procedures, and tools in Python, TypeScript, JavaScript, and related stacks—and see where delivery drifts from what was supposed to be taught.',
   published: true,
   theme: {
-    background: '#12161a',
-    surface: '#1c242c',
-    ink: '#f3f6f4',
-    muted: '#b7c2c6',
-    accent: '#d7b07a',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#08c5d8',
   },
   hero: {
     eyebrow: 'Internal product',
@@ -19,7 +19,7 @@ export const lumaProject: ProjectDocument = {
     lede: 'Technology Course Review',
     highlight:
       'Content quality review dropped by about 90%—reviewers could spot-check instead of reading every lesson end to end.',
-    role: 'Plottr could make a presentation look complete and still have no account of the skills, APIs, or procedures a learner was supposed to practice. I built Luma to inspect technology education itself: what concepts and processes were taught, how they connect, and whether the delivered material supported the objective.',
+    role: 'Presentation Generation could make a presentation look complete and still have no account of the skills, APIs, or procedures a learner was supposed to practice. I built Luma to inspect technology education itself: what concepts and processes were taught, how they connect, and whether the delivered material supported the objective.',
     meta: 'Technology education · Published',
     tags: [
       'Product Strategy',
@@ -37,7 +37,7 @@ export const lumaProject: ProjectDocument = {
       eyebrow: 'Where it came from',
       title: 'The Problem',
       paragraphs: [
-        'The failure showed up inside Plottr. A model could fill an attractive template and still have no judgment about whether a Python function, a TypeScript type, or a JavaScript procedure had earned its place—or whether the lesson taught the process a learner needed. Pedagogy for technology courses does not fall out of one prompt.',
+        'The failure showed up inside Presentation Generation. A model could fill an attractive template and still have no judgment about whether a Python function, a TypeScript type, or a JavaScript procedure had earned its place—or whether the lesson taught the process a learner needed. Pedagogy for technology courses does not fall out of one prompt.',
         'I started by asking what an author decides in a tech lesson: which concepts, which procedures, which tools, and in what order. Content quality, peer review, and the people reading the outcome needed a view of that teaching structure, not another slide.',
         'The model distinguishes what was taught from how it was taught: explanation, demonstration, worked example, and other instructional moves. I designed the taxonomy and the relationships, including prerequisites across languages and tooling. Luma began with presentation authors and grew toward anyone comparing an approved technology outline with what was actually delivered.',
       ],

@@ -1,25 +1,25 @@
 import type { ProjectDocument } from './types'
 
 export const plottrProject: ProjectDocument = {
-  slug: 'plottr',
-  title: 'Plottr',
+  slug: 'presentation-generation',
+  title: 'Presentation Generation',
   description:
-    'The next step after SlideKit: import a presentation, review it against the standards, lightly edit it, and export it, without treating the original file as the only source of truth.',
+    'The next step after Presentation Toolset: import a presentation, review it against the standards, lightly edit it, and export it, without treating the original file as the only source of truth.',
   published: true,
   theme: {
-    background: '#101614',
-    surface: '#18211e',
-    ink: '#f3f6f2',
-    muted: '#b7c4bb',
-    accent: '#8fb9a4',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#08c5d8',
   },
   hero: {
     eyebrow: 'Internal product',
-    title: 'Plottr',
+    title: 'Presentation Generation',
     lede: 'Import, Review, and Export',
     highlight:
       'Beta testing showed import, review, and export mattered more than the full editor I had prototyped—so I narrowed the scope accordingly.',
-    role: 'SlideKit could help inside PowerPoint. Plottr was my attempt to make the presentation itself a document that could be imported, reviewed, and exported, including from Keynote. I owned the concept, the design, and the build. DevOps was outside my scope.',
+    role: 'Presentation Toolset could help inside PowerPoint. Presentation Generation was my attempt to make the presentation itself a document that could be imported, reviewed, and exported, including from Keynote. I owned the concept, the design, and the build. DevOps was outside my scope.',
     meta: 'Presentation review · Published',
     tags: [
       'Product Strategy',
@@ -83,14 +83,14 @@ export const plottrProject: ProjectDocument = {
       frames: [
         {
           src: '/images/v2/plottr/new-project.png',
-          alt: 'Plottr new project screen with options to browse templates, upload a PowerPoint file, or start with AI',
+          alt: 'Presentation Generation new project screen with options to browse templates, upload a PowerPoint file, or start with AI',
           label: 'New project',
           note: 'Template, upload, or generate. The empty deck is the starting point of the prototype editor.',
           fit: 'contain',
         },
         {
           src: '/images/v2/plottr/ai-copilot.png',
-          alt: 'Plottr editor with an AI Copilot asking to summarize a selected text block on a course summary slide',
+          alt: 'Presentation Generation editor with an AI Copilot asking to summarize a selected text block on a course summary slide',
           label: 'AI Copilot',
           note: 'Conversational edits on a selected element. Generated and assisted slides lived in the prototype, not the beta.',
           fit: 'contain',
@@ -104,7 +104,7 @@ export const plottrProject: ProjectDocument = {
       eyebrow: 'The document path',
       title: 'Document Pipeline',
       intro:
-        'Plottr used the same pipeline idea as the earlier presentation-builder story: bring a deck in, normalize it into one document, review against standards, and export again. The schema snippet in the diagram is illustrative. I left internal field mapping off this page.',
+        'Presentation Generation used the same pipeline idea as the earlier presentation-builder story: bring a deck in, normalize it into one document, review against standards, and export again. The schema snippet in the diagram is illustrative. I left internal field mapping off this page.',
       image: '/images/case-studies/presentation-builder/workflow-diagram.png',
       imageAlt:
         'Sanitized workflow diagram from presentation input through structured document, validation, and export',
@@ -131,7 +131,7 @@ export const plottrProject: ProjectDocument = {
       title: 'Selection-Based Controls',
       paragraphs: [
         'The layout I kept was a slide list, the active slide, and a panel for the properties and the feedback that belonged to the selection. Review happened before recording. Approved fonts were the only ones on offer; other controls stayed hidden until something was selected.',
-        'The product moved more than once: a broad editor, then a narrower beta, then an unfinished tie into the centralized standards review, with a fuller editor still later. A closer connection to VideoKit was a direction, not a shipped feature. Odd editor behavior got simpler as the beta dropped tools that created more maintenance than clarity.',
+        'The product moved more than once: a broad editor, then a narrower beta, then an unfinished tie into the centralized standards review, with a fuller editor still later. A closer connection to Video Review was a direction, not a shipped feature. Odd editor behavior got simpler as the beta dropped tools that created more maintenance than clarity.',
         'I directed the document model, the interface, and what the beta would leave out. AI assisted the research and the implementation. The release did not match the original idea of a full editor, and that was the right narrowing.',
       ],
     },
@@ -143,7 +143,7 @@ export const plottrProject: ProjectDocument = {
       title: 'Results',
       statement: 'Import, review, and export earned their place. The full editor had not, yet.',
       detail:
-        'Plottr moved through staging into a published release with internal testers and a small number of external users, then continued gathering feedback. It was not as far along as VideoKit. I have no business metric I can show. What I would keep is the willingness to follow the value that appeared, even when it was the conversion rather than the editor, and to admit that visual generation alone could not guarantee a lesson.',
+        'Presentation Generation moved through staging into a published release with internal testers and a small number of external users, then continued gathering feedback. It was not as far along as Video Review. I have no business metric I can show. What I would keep is the willingness to follow the value that appeared, even when it was the conversion rather than the editor, and to admit that visual generation alone could not guarantee a lesson.',
     }
   ],
 }

@@ -7,11 +7,11 @@ export const labsProject: ProjectDocument = {
     'An AI-assisted hands-on lab production workflow that speeds drafting while keeping code checks, instructional judgment, and final approval with a person.',
   published: true,
   theme: {
-    background: '#161410',
-    surface: '#241f1a',
-    ink: '#f6f1ea',
-    muted: '#cbbdae',
-    accent: '#d7b07a',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#e66e42',
   },
   hero: {
     eyebrow: 'Labs',

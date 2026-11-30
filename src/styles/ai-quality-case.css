@@ -1,0 +1,124 @@
+/* AI-Assisted Content Quality Review — extends shared .vk case-study shell. */
+
+.aq .vk-bar__crumb {
+  max-width: min(42vw, 280px);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Sticky section labels (desktop / tablet landscape) */
+.aq-sticky {
+  position: sticky;
+  top: 88px;
+  align-self: start;
+  z-index: 1;
+}
+
+/* Media sits outside the sticky containing block so titles don't overlay art */
+.aq-sec-media {
+  margin-top: clamp(28px, 4vw, 48px);
+}
+
+.aq-question {
+  margin: 28px 0 0;
+  max-width: 36ch;
+  font-size: clamp(22px, 2.6vw, 32px);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  color: var(--v3-ink);
+}
+
+.aq-finding {
+  margin: 28px 0 0;
+  padding: 24px 0 0;
+  border-top: 1px solid color-mix(in srgb, var(--v3-line) 70%, transparent);
+  max-width: 42ch;
+}
+
+.aq-finding h3 {
+  margin: 0 0 10px;
+  font-size: clamp(20px, 2.2vw, 26px);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.2;
+}
+
+.aq-finding p {
+  margin: 0;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--vk-muted);
+}
+
+.aq-framing {
+  margin: 20px 0 0;
+  max-width: 48ch;
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--vk-soft);
+}
+
+.aq-why {
+  margin: 8px 0 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: var(--vk-soft);
+}
+
+.aq-why strong {
+  color: var(--v3-ink);
+  font-weight: 700;
+}
+
+.aq-rationale {
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 12px;
+  max-width: 48ch;
+}
+
+.aq-rationale li {
+  position: relative;
+  padding-left: 16px;
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--vk-muted);
+}
+
+.aq-rationale li::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 1px;
+  background: var(--v3-cyan, #08c5d8);
+}
+
+.aq-dual-media {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--vk-gap);
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .aq-sticky {
+    position: static;
+  }
+
+  .aq-dual-media {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .aq .vk-bar__crumb {
+    display: none;
+  }
+}

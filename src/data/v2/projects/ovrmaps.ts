@@ -11,11 +11,11 @@ export const ovrmapsProject: ProjectDocument = {
   closing:
     'Placing a pin on the map is straightforward. The harder part is giving the next person useful context—what you found, what changed, and what to expect when they arrive.',
   theme: {
-    background: '#121614',
-    surface: '#1a221c',
-    ink: '#f4f7f2',
-    muted: '#c5cfc4',
-    accent: '#c4a46a',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#20d369',
   },
   hero: {
     eyebrow: 'Independent product',

@@ -784,23 +784,24 @@
   height: 100%;
 }
 
-.v2-honeycomb__art--luma {
-  background: #121018;
+.v2-honeycomb__art--luma,
+.v2-honeycomb__art--video,
+.v2-honeycomb__art--slides,
+.v2-honeycomb__art--plottr {
+  background: #f5f4f2;
 }
 
-.v2-honeycomb__art--luma img {
+.v2-honeycomb__art--luma img,
+.v2-honeycomb__art--video img,
+.v2-honeycomb__art--slides img,
+.v2-honeycomb__art--plottr img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 38%;
+  object-position: center;
 }
 
-.v2-honeycomb__art--video {
-  background: #101114;
-}
-
-.v2-honeycomb__art--video img,
-.v2-honeycomb__monitor img {
+.v2-honeycomb__art--video .v2-honeycomb__monitor img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -862,7 +863,7 @@
 }
 
 .v2-honeycomb__art--lab {
-  background: #12181c;
+  background: #f5f4f2;
 }
 
 .v2-honeycomb__art--lab img,
@@ -892,7 +893,7 @@
 }
 
 .v2-honeycomb__art--play {
-  background: #12110f;
+  background: #f5f4f2;
 }
 
 .v2-honeycomb-launch,

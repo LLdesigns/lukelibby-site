@@ -9,11 +9,11 @@ export const wyldtracksProject: ProjectDocument = {
   liveUrl: 'https://www.wyldtracks.com',
   liveLabel: 'Published product',
   theme: {
-    background: '#101714',
-    surface: '#1a2420',
-    ink: '#f4f7f2',
-    muted: '#b7c4bb',
-    accent: '#8fd0a6',
+    background: '#f5f4f2',
+    surface: '#ffffff',
+    ink: '#101010',
+    muted: '#5c5c5c',
+    accent: '#20d369',
   },
   hero: {
     eyebrow: 'Independent product',
