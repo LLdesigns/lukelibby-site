@@ -2,7 +2,7 @@ export const SITE_URL = 'https://lukelibby.com'
 
 export const siteManifest = {
   name: 'Luke Libby',
-  tagline: 'Creative Technologist and Product Designer',
+  tagline: 'AI-Native Product Builder / Creative Technologist',
   summary:
     "I help teams move from friction to flow. I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed. From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.",
   positioning:

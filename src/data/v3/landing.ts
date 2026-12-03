@@ -14,8 +14,8 @@ export const v3Nav = [
 ] as const
 
 export const v3Hero = {
-  eyebrow: 'Creative Technologist',
-  eyebrowRole: 'Product Designer',
+  eyebrow: 'AI-Native Product Builder',
+  eyebrowRole: 'Creative Technologist',
   titleBefore: 'I ',
   titleHighlight: 'help',
   titleAfter: ' teams move from friction to flow',

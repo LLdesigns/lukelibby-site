@@ -204,7 +204,7 @@ export function V3LandingPage() {
             <div className="v3-eyebrow">
               {v3Hero.eyebrow}
               <span className="v3-eyebrow__sep" aria-hidden="true">
-                |
+                /
               </span>
               {v3Hero.eyebrowRole}
             </div>
