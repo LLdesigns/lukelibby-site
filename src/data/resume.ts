@@ -13,7 +13,7 @@ export const resumeMeta = {
 
 /** Served from /public/resume.pdf — keep the download name in sync with the source file. */
 export const resumePdf = {
-  href: '/resume.pdf',
+  href: '/resume.pdf?v=20261203',
   filename: 'Luke Libby-Resume-2026.pdf',
 } as const
 
