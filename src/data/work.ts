@@ -32,7 +32,7 @@ export const workPageIntro =
 
 export const workPositioningLine =
 
-  'I design and build the systems behind useful digital products, turning messy workflows into clear interfaces, prototypes, AI tools, and internal platforms.'
+  'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.'
 
 
 

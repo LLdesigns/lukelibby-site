@@ -2,11 +2,11 @@ export const SITE_URL = 'https://lukelibby.com'
 
 export const siteManifest = {
   name: 'Luke Libby',
-  tagline: 'Creative Technologist and Product Builder',
+  tagline: 'Creative Technologist and Product Designer',
   summary:
-    'I design and build the systems behind useful digital products — turning messy workflows into clear interfaces, prototypes, AI tools, and internal platforms. Portfolio covers AI workflows, internal tools, outdoor products, and learning systems.',
+    'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
   positioning:
-    'Creative technologist and product builder with ten-plus years at Pluralsight and freelance work across AI systems, video production, hands-on labs, and practical software.',
+    'Creative technologist and product designer based in Tulsa, Oklahoma. Ten-plus years at Pluralsight building learning products and production systems, then independent work across AI workflows, internal tools, and outdoor products.',
   contact: 'https://lukelibby.com/#contact',
   resumePdf: 'https://lukelibby.com/resume.pdf',
   linkedIn: 'https://www.linkedin.com/in/luke-libby1/',
@@ -19,7 +19,7 @@ export const publicPages = [
     path: '/',
     title: 'Home',
     description:
-      'Luke Libby — Creative Technologist and Product Builder. Gallery of published product work: AI workflows, internal tools, outdoor products, and learning systems.',
+      'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
     section: 'Site',
   },
   {

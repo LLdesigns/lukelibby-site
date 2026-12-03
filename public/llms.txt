@@ -1,17 +1,17 @@
 # Luke Libby
 
-> Creative Technologist and Product Builder
+> Creative Technologist and Product Designer
 
-I design and build the systems behind useful digital products — turning messy workflows into clear interfaces, prototypes, AI tools, and internal platforms. Portfolio covers AI workflows, internal tools, outdoor products, and learning systems.
+I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.
 
-Creative technologist and product builder with ten-plus years at Pluralsight and freelance work across AI systems, video production, hands-on labs, and practical software.
+Creative technologist and product designer based in Tulsa, Oklahoma. Ten-plus years at Pluralsight building learning products and production systems, then independent work across AI workflows, internal tools, and outdoor products.
 
 - Contact: https://lukelibby.com/#contact
 - Resume PDF: https://lukelibby.com/resume.pdf
 - LinkedIn: https://www.linkedin.com/in/luke-libby1/
 
 ## Site
-- [Home](https://lukelibby.com/): Luke Libby — Creative Technologist and Product Builder. Gallery of published product work: AI workflows, internal tools, outdoor products, and learning systems.
+- [Home](https://lukelibby.com/): I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.
 - [My Work](https://lukelibby.com/work): Full index of product work by Luke Libby. Selected case studies also appear on the homepage; each tile opens /work/:slug.
 
 ## Work

@@ -3,9 +3,9 @@ export const SITE_URL = 'https://lukelibby.com'
 export const siteMeta = {
   name: 'Luke Libby',
   title: 'Luke Libby — Creative Technologist',
-  tagline: 'Creative Technologist and Product Builder',
+  tagline: 'Creative Technologist and Product Designer',
   description:
-    'Luke Libby — Creative Technologist and Product Builder. Internal tools, learning products, and video production at Pluralsight; independent mapping and wildlife apps.',
+    'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
   locale: 'en_US',
   defaultImagePath: '/images/luke-libby.png',
   twitterHandle: '@lukelibby',
