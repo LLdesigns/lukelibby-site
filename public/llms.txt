@@ -2,16 +2,16 @@
 
 > Creative Technologist and Product Designer
 
-I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.
+I help teams move from friction to flow. I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed. From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.
 
-Creative technologist and product designer based in Tulsa, Oklahoma. Ten-plus years at Pluralsight building learning products and production systems, then independent work across AI workflows, internal tools, and outdoor products.
+Creative technologist and product designer based in Tulsa, Oklahoma. More than twelve years at Pluralsight building learning products and production systems, now independent work across AI workflows, internal tools, and outdoor products.
 
 - Contact: https://lukelibby.com/#contact
 - Resume PDF: https://lukelibby.com/resume.pdf
 - LinkedIn: https://www.linkedin.com/in/luke-libby1/
 
 ## Site
-- [Home](https://lukelibby.com/): I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.
+- [Home](https://lukelibby.com/): I help teams move from friction to flow. I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed. From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.
 - [My Work](https://lukelibby.com/work): Full index of product work by Luke Libby. Selected case studies also appear on the homepage; each tile opens /work/:slug.
 
 ## Work
@@ -21,7 +21,7 @@ Creative technologist and product designer based in Tulsa, Oklahoma. Ten-plus ye
 - [Presentation Toolset](https://lukelibby.com/work/presentation-toolset): PowerPoint standards add-in. Slide review time down ~28% and slide creation time down ~34% by catching presentation problems before video production.
 - [Video Review](https://lukelibby.com/work/video-review): Internal AI-assisted video review workflow for findings, status, and standards checks in one place. Reviewers reported about 30% less time in review.
 - [Presentation Generation](https://lukelibby.com/work/presentation-generation): Presentation review product: import a deck, check it against standards, and export actionable findings without treating the original file as the only source of truth.
-- [AI Quality Review](https://lukelibby.com/work/ai-quality-review): Technology-course review system for objectives, concepts, procedures, and tools. Content quality review dropped by about 90% via structured spot-checks.
+- [AI Quality Review](https://lukelibby.com/work/ai-quality-review): What if we could understand the quality of a technical course without manually reviewing every minute of it? An agentic AI system built around semantic reasoning, instructional quality, and verifiable findings.
 - [AI-Assisted Lab Production](https://lukelibby.com/work/ai-lab-production): How I helped compress hands-on lab production from weeks to days through a human-reviewed, multi-agent AI workflow—without handing publication decisions to the model.
 
 ## Brand & Interface Systems

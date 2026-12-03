@@ -100,7 +100,7 @@ export const consultingFit = [
 
 export const consultingProof = {
   intro:
-    'Ten-plus years at Pluralsight building and shipping products end to end: AI field tools, education platforms, and production automation.',
+    'More than twelve years at Pluralsight building and shipping products end to end: AI field tools, education platforms, and production automation.',
   highlights: [
     {
       label: 'WyldTracks',

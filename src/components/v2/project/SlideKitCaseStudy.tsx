@@ -141,6 +141,10 @@ export function SlideKitCaseStudy() {
                 <h1 id="sk-title">{cs.hero.title}</h1>
               </div>
               <p className="vk-lede">{cs.hero.intro}</p>
+              <p className="vk-confidential">
+                Due to company confidentiality, I can&apos;t show the actual product visuals. These are
+                representative illustrations.
+              </p>
               <dl className="vk-meta">
                 {cs.hero.meta.map((item) => (
                   <div key={item.label}>

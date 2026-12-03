@@ -143,6 +143,10 @@ export function LabsCaseStudy() {
                   </p>
                 ))}
               </div>
+              <p className="vk-confidential">
+                Due to company confidentiality, I can&apos;t show the actual product visuals. These are
+                representative illustrations.
+              </p>
               <dl className="vk-meta">
                 {cs.hero.meta.map((item) => (
                   <div key={item.label}>

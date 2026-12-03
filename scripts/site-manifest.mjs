@@ -4,9 +4,9 @@ export const siteManifest = {
   name: 'Luke Libby',
   tagline: 'Creative Technologist and Product Designer',
   summary:
-    'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
+    "I help teams move from friction to flow. I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed. From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.",
   positioning:
-    'Creative technologist and product designer based in Tulsa, Oklahoma. Ten-plus years at Pluralsight building learning products and production systems, then independent work across AI workflows, internal tools, and outdoor products.',
+    'Creative technologist and product designer based in Tulsa, Oklahoma. More than twelve years at Pluralsight building learning products and production systems, now independent work across AI workflows, internal tools, and outdoor products.',
   contact: 'https://lukelibby.com/#contact',
   resumePdf: 'https://lukelibby.com/resume.pdf',
   linkedIn: 'https://www.linkedin.com/in/luke-libby1/',
@@ -19,7 +19,7 @@ export const publicPages = [
     path: '/',
     title: 'Home',
     description:
-      'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
+      "I help teams move from friction to flow. I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed. From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.",
     section: 'Site',
   },
   {
@@ -75,7 +75,7 @@ export const publicPages = [
     path: '/work/ai-quality-review',
     title: 'AI Quality Review',
     description:
-      'Technology-course review system for objectives, concepts, procedures, and tools. Content quality review dropped by about 90% via structured spot-checks.',
+      'What if we could understand the quality of a technical course without manually reviewing every minute of it? An agentic AI system built around semantic reasoning, instructional quality, and verifiable findings.',
     section: 'Work',
   },
   {

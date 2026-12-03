@@ -139,6 +139,10 @@ export function VideoKitCaseStudy() {
                 <h1 id="vk-title">{cs.hero.title}</h1>
               </div>
               <p className="vk-lede">{cs.hero.intro}</p>
+              <p className="vk-confidential">
+                Due to company confidentiality, I can&apos;t show the actual product visuals. These are
+                representative illustrations.
+              </p>
               <dl className="vk-meta">
                 {cs.hero.meta.map((item) => (
                   <div key={item.label}>
@@ -149,7 +153,7 @@ export function VideoKitCaseStudy() {
               </dl>
             </div>
             <div className="vk-col vk-col--7 vk-hero__visual" data-reveal>
-              <WireWorkspace className="vk-wire--hero" note={false} />
+              <WireWorkspace className="vk-wire--hero" />
             </div>
           </div>
         </section>

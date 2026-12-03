@@ -19,7 +19,10 @@ export const v3Hero = {
   titleBefore: 'I ',
   titleHighlight: 'help',
   titleAfter: ' teams move from friction to flow',
-  lede: 'I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
+  lede: [
+    "I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed.",
+    'From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.',
+  ],
   primaryCta: { label: 'Work With Me →', href: '#contact' },
   secondaryCta: { label: 'Explore My Work', href: '#work' },
 } as const
@@ -113,7 +116,7 @@ export const v3SelectedWork: {
       title: 'AI Quality Review',
       tags: 'AI · Content intelligence',
       headline: 'Improving content generation and review.',
-      body: 'I developed AI-assisted workflows for extracting learning objectives, generating content and supporting review, with feedback from authors and the content quality team.',
+      body: 'What if we could understand the quality of a technical course without manually reviewing every minute of it? An agentic AI system built around semantic reasoning, instructional quality, and verifiable findings.',
       result: '15',
       resultLabel: 'Authors in pilot',
       image: '/images/v3/abstract/ai-quality-review.jpg',
@@ -136,23 +139,105 @@ export const v3SelectedWork: {
   ],
 }
 
+export const v3HowIWork = {
+  label: 'How I work',
+  items: [
+    {
+      accent: 'orange' as const,
+      title: 'Be curious first.',
+      body: 'I like understanding why a problem exists before deciding what needs to be built.',
+    },
+    {
+      accent: 'cyan' as const,
+      title: 'Everything is connected.',
+      body: 'Good products are more than good interfaces. I care about the systems, relationships, and decisions underneath them.',
+    },
+    {
+      accent: 'green' as const,
+      title: 'Make it real.',
+      body: 'A prototype is a great starting point, but I get the most satisfaction from building something people can actually use.',
+    },
+    {
+      accent: 'ink' as const,
+      title: 'Never stop tinkering.',
+      body: "There's always something to learn, improve, simplify, or rethink. That's part of what makes building things fun.",
+    },
+  ],
+}
+
 export const v3About = {
   label: 'About me',
   lead: 'Creative technologist and product designer based in Tulsa, Oklahoma.',
-  body: 'I spent ten-plus years at Pluralsight building learning products and production systems, then took that craft into independent work across AI workflows, internal tools, and outdoor products. Outside of work you will usually find me on a mountain bike, out Jeeping, or chasing trails somewhere with a map and a little too much curiosity. I care about clear UX, education, and making complex systems feel simple for the people who use them.',
+  paragraphs: [
+    "I've always enjoyed figuring out how things work, but probably more than that, I've enjoyed figuring out how they could work better.",
+    'I spent over 12 years at Pluralsight, starting in video production, moving into hands-on technical learning, and eventually finding myself designing and building the very tools that supported those workflows.',
+    "I'm a designer by education, a technologist by curiosity, and a product builder by practice. AI coding agents like Cursor, Claude Code, and Codex have become a natural extension of how I work, allowing me to take the things I design and turn them into functioning software.",
+    'I enjoy the entire process. Understanding the problem, sketching out ideas, figuring out the underlying systems, building, breaking things, fixing them, and eventually getting something into someone\'s hands.',
+    "When I'm not behind a computer, I'm probably somewhere in the woods, exploring a new trail, playing guitar, or getting distracted by another idea for something to build.",
+  ],
   photoSrc: '/images/v3/luke-about.png',
   photoAlt: 'Luke Libby in a plaid shirt and orange Simms hat',
   stats: [
-    { value: '12', label: 'Years of experience' },
-    { value: '60+', label: 'Hands-on labs teaching in Python, R and SQL' },
-    { value: '200+', label: 'Video courses supported through production' },
-    { value: '100+', label: 'SMEs assisted through production' },
+    { value: '12+', label: 'Years of solving problems with technology' },
+    { value: '7', label: 'Products built from the ground up' },
+    { value: '0 → 1', label: 'From an idea to working software' },
+    { value: 'AI-Native', label: 'How I build, not just what I build' },
   ],
 }
 
 export const v3Contact = {
-  title: 'Work with me',
-  body: 'Open to conversations about consulting, product collaborations, and full-time opportunities.',
+  title: 'Have something in mind?',
+  paragraphs: [
+    "Maybe there's a process at your company that nobody enjoys. Maybe you're juggling five different tools to accomplish one thing. Or maybe you've had an idea for a product but haven't quite figured out how to bring it to life.",
+    "That's the kind of work I enjoy.",
+    'I work with people to understand their problems, design thoughtful solutions, and build functioning software using AI-native development.',
+  ],
+  services: [
+    {
+      accent: 'orange' as const,
+      title: 'Product Development',
+      body: 'From the napkin sketch to something people can actually use.',
+      items: [
+        'Product discovery',
+        'UX/UI design',
+        'System architecture',
+        'AI-directed development',
+      ],
+    },
+    {
+      accent: 'cyan' as const,
+      title: 'AI & Intelligent Systems',
+      body: 'Making AI useful, not just impressive.',
+      items: [
+        'Custom agents and workflows',
+        'Multi-agent orchestration',
+        'Knowledge and data systems',
+        'Automated evaluation and validation',
+      ],
+    },
+    {
+      accent: 'green' as const,
+      title: 'Internal Tools & Automation',
+      body: "Because work doesn't always need to be as complicated as we've made it.",
+      items: [
+        'Custom business applications',
+        'Workflow automation',
+        'Data and API integrations',
+        'Operational tools',
+      ],
+    },
+    {
+      accent: 'ink' as const,
+      title: 'Ongoing Development',
+      body: 'Building something is only the beginning.',
+      items: [
+        'Feature development',
+        'Testing and debugging',
+        'System improvements',
+        'Product iteration',
+      ],
+    },
+  ],
   email: 'lukelibbydesigns@gmail.com',
   ctaLabel: 'Connect on LinkedIn →',
   ctaHref: siteMeta.linkedInUrl,

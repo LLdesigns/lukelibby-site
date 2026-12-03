@@ -6,7 +6,8 @@ type WireProps = {
   note?: boolean | string
 }
 
-const NOTE = 'Conceptual illustration. Not an actual product interface.'
+const NOTE =
+  "Due to company confidentiality, I can't show the actual product visuals. These are representative illustrations."
 
 function Frame({
   children,

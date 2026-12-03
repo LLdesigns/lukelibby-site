@@ -5,7 +5,7 @@ export const siteMeta = {
   title: 'Luke Libby — Creative Technologist',
   tagline: 'Creative Technologist and Product Designer',
   description:
-    'I help teams move from friction to flow. I partner with organizations to uncover operational bottlenecks, redesign workflows, and build the systems, processes, and technology that help teams create and deliver better work.',
+    "I help teams move from friction to flow. I'm a designer, builder, and naturally curious person. I use AI coding agents to turn ideas into working software, whether that's solving a frustrating business problem or building something I wish existed. From the first sketch to the production release, I enjoy figuring out how all the pieces fit together.",
   locale: 'en_US',
   defaultImagePath: '/images/luke-libby.png',
   twitterHandle: '@lukelibby',

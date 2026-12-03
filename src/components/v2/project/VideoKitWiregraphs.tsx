@@ -7,7 +7,8 @@ type WiregraphProps = {
   note?: boolean | string
 }
 
-const NOTE = 'Conceptual illustration. Not an actual product interface.'
+const NOTE =
+  "Due to company confidentiality, I can't show the actual product visuals. These are representative illustrations."
 
 function Frame({
   children,
@@ -521,7 +522,7 @@ export function WireEvolution({ caption, className, note }: WiregraphProps) {
       label="Product evolution stages"
       caption={caption}
       className={className}
-      note={note ?? 'Conceptual illustration.'}
+      note={note ?? true}
       aspect="21 / 9"
     >
       <svg viewBox="0 0 840 360" role="img" aria-hidden="true">

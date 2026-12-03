@@ -802,11 +802,28 @@
 }
 
 .vk-wire__note {
-  margin: 6px 0 0;
-  color: var(--vk-soft);
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.02em;
+  position: relative;
+  z-index: 2;
+  margin: 12px 0 0;
+  max-width: 62ch;
+  color: color-mix(in srgb, var(--v3-ink) 72%, transparent);
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0;
+  line-height: 1.45;
+}
+
+.vk-confidential {
+  margin: 18px 0 0;
+  max-width: 46ch;
+  color: color-mix(in srgb, var(--v3-ink) 68%, transparent);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 1.45;
+}
+
+.vk-hero__visual .vk-wire__note {
+  display: none;
 }
 
 /* Hero art already includes browser chrome — avoid a second nested frame */

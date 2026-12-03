@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
+import { useEffect, useLayoutEffect, useRef, useState, type CSSProperties } from 'react'
 import { Link } from 'react-router-dom'
 import { V3AccentShapes } from '../../components/v3/V3AccentShapes'
 import { V3Shell } from '../../components/v3/V3Shell'
@@ -8,6 +8,7 @@ import {
   v3Capabilities,
   v3Contact,
   v3Hero,
+  v3HowIWork,
   v3Nav,
   v3SelectedWork,
 } from '../../data/v3/landing'
@@ -29,6 +30,38 @@ export function V3LandingPage() {
   const [greenStyle, setGreenStyle] = useState<CSSProperties | undefined>()
   const [greenGrown, setGreenGrown] = useState(false)
   const greenLockedRef = useRef(false)
+  const howRef = useRef<HTMLElement>(null)
+  const [howIn, setHowIn] = useState(false)
+
+  useEffect(() => {
+    const section = howRef.current
+    if (!section) return
+
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches
+    const show = () => setHowIn(true)
+    if (reduced) {
+      show()
+      return
+    }
+
+    const rect = section.getBoundingClientRect()
+    const vh = window.innerHeight || 1
+    if (rect.top < vh * 0.86 && rect.bottom > vh * 0.12) {
+      show()
+      return
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (!entry?.isIntersecting) return
+        show()
+        observer.disconnect()
+      },
+      { rootMargin: '0px 0px -10% 0px', threshold: 0.18 },
+    )
+    observer.observe(section)
+    return () => observer.disconnect()
+  }, [])
 
   useLayoutEffect(() => {
     const hero = heroRef.current
@@ -183,7 +216,9 @@ export function V3LandingPage() {
               {v3Hero.titleAfter}
               <span className="v3-dot" aria-hidden="true" />
             </h1>
-            <p>{v3Hero.lede}</p>
+            {v3Hero.lede.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
             <div className="v3-actions">
               <a className="v3-btn v3-btn--primary" href={v3Hero.primaryCta.href}>
                 {v3Hero.primaryCta.label}
@@ -278,6 +313,29 @@ export function V3LandingPage() {
           </div>
         </section>
 
+        <section
+          ref={howRef}
+          className={howIn ? 'v3-section v3-how is-in' : 'v3-section v3-how'}
+          id="how-i-work"
+          aria-labelledby="how-i-work-heading"
+        >
+          <h2 className="v3-section-label" id="how-i-work-heading">
+            {v3HowIWork.label}
+          </h2>
+          <div className="v3-process">
+            {v3HowIWork.items.map((item, index) => (
+              <div
+                key={item.title}
+                className="v3-process__step v3-how__card"
+                style={{ '--i': index } as CSSProperties}
+              >
+                <h3>{item.title}</h3>
+                <p>{item.body}</p>
+              </div>
+            ))}
+          </div>
+        </section>
+
         <section className="v3-section v3-about" id="about" aria-labelledby="about-heading">
           <h2 className="v3-section-label" id="about-heading">
             {v3About.label}
@@ -299,9 +357,11 @@ export function V3LandingPage() {
               <p className="v3-lead" data-reveal>
                 {v3About.lead}
               </p>
-              <p className="v3-about__body" data-reveal>
-                {v3About.body}
-              </p>
+              {v3About.paragraphs.map((paragraph) => (
+                <p className="v3-about__body" data-reveal key={paragraph}>
+                  {paragraph}
+                </p>
+              ))}
             </div>
           </div>
         </section>
@@ -311,8 +371,29 @@ export function V3LandingPage() {
             {v3Contact.title}
             <span className="v3-dot" aria-hidden="true" />
           </h2>
-          <div data-reveal>
-            <p>{v3Contact.body}</p>
+          <div className="v3-contact__intro">
+            {v3Contact.paragraphs.map((paragraph) => (
+              <p key={paragraph}>{paragraph}</p>
+            ))}
+          </div>
+          <div className="v3-contact__services">
+            {v3Contact.services.map((service) => (
+              <div
+                key={service.title}
+                className="v3-contact__service"
+                style={{ '--accent': accentVar[service.accent] } as CSSProperties}
+              >
+                <h3>{service.title}</h3>
+                <p>{service.body}</p>
+                <ul>
+                  {service.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+          <div className="v3-contact__reach">
             <p className="v3-contact__email">
               <a href={`mailto:${v3Contact.email}`}>{v3Contact.email}</a>
             </p>
